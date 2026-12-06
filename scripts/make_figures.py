@@ -57,6 +57,13 @@ def build() -> dict[str, "plt.Figure"]:
             pd.read_csv(RESULTS / "frame_variance_components.csv"),
             pd.read_csv(RESULTS / "frame_gc_stratified.csv"))
 
+    antisd = RESULTS / "frame_antisd_by_phylum.csv"
+    if antisd.exists():
+        out["three-checks.png"] = figures.three_checks(
+            pd.read_csv(antisd),
+            pd.read_csv(RESULTS / "frame_ribosomal_paired.csv"),
+            pd.read_csv(RESULTS / "frame_by_start_codon.csv", index_col=0))
+
     out["holdout.png"] = figures.holdout(
         pd.read_csv(RESULTS / "holdout_roc.csv"),
         pd.read_csv(RESULTS / "holdout_sd.csv"),

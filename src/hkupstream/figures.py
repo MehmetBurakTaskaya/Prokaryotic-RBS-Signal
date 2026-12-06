@@ -381,3 +381,68 @@ def phylum_prediction(by_phylum: pd.DataFrame, components: pd.DataFrame,
     _letter(ax4, "d", dx=-0.52)
     fig.tight_layout()
     return fig
+
+
+def three_checks(antisd: pd.DataFrame, ribosomal: pd.DataFrame,
+                 by_codon: pd.DataFrame):
+    """Three checks: the scoring assumption, a functional test, and a free one.
+
+    Panel a asks whether scoring every genome against E. coli's 16S tail
+    invented the phylum differences.  Panel b asks whether the score tracks
+    anything functional.  Panel c tests a second prediction from the same paper.
+    """
+    fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(PAGE, 2.9))
+
+    lo = min(antisd["ecoli_tail"].min(), antisd["own_tail"].min()) - 0.4
+    hi = max(antisd["ecoli_tail"].max(), antisd["own_tail"].max()) + 0.4
+    ax1.plot([lo, hi], [lo, hi], ":", color=META_GREY, lw=1.0)
+    named = antisd["phylum"].isin(["Bacteroidota", "Bacillota"])
+    ax1.scatter(antisd.loc[~named, "ecoli_tail"], antisd.loc[~named, "own_tail"],
+                s=18, color=NULL_GREY, alpha=0.7, lw=0)
+    ax1.scatter(antisd.loc[named, "ecoli_tail"], antisd.loc[named, "own_tail"],
+                s=34, color=FOCAL, lw=0)
+    # label away from the diagonal and from the panel edges, which the two
+    # marked phyla sit close to
+    for _, row in antisd[named].iterrows():
+        towards_middle = 1 if row["ecoli_tail"] < (lo + hi) / 2 else -1
+        ax1.annotate(row["phylum"], (row["ecoli_tail"], row["own_tail"]),
+                     textcoords="offset points",
+                     xytext=(10 * towards_middle, -4 * towards_middle),
+                     ha="left" if towards_middle > 0 else "right",
+                     va="center", color=FOCAL,
+                     fontsize=mpl.rcParams["legend.fontsize"])
+    ax1.set_xlabel("scored with E. coli's 16S tail")
+    ax1.set_ylabel("scored with each genome's own")
+    ax1.set_title("The ranking is not an artefact\nof one species' ribosome")
+    ax1.set_xlim(lo, hi); ax1.set_ylim(lo, hi)
+    _letter(ax1, "a", dx=-0.30)
+
+    order = np.argsort(ribosomal["difference"].to_numpy())
+    diffs = ribosomal["difference"].to_numpy()[order]
+    colours = [FOCAL if d < 0 else NULL_GREY for d in diffs]
+    ax2.bar(np.arange(len(diffs)), diffs, color=colours, width=0.9)
+    ax2.axhline(0, color=META_GREY, lw=0.8)
+    ax2.set_xticks([])
+    ax2.set_xlabel(f"{len(diffs)} genomes")
+    ax2.set_ylabel("ribosomal minus other\n(kcal/mol)")
+    ax2.set_title("Ribosomal protein genes pair\nbetter than their own genome")
+    ax2.margins(x=0.02)
+    _letter(ax2, "b", dx=-0.34)
+
+    codons = by_codon.reindex(["ATG", "GTG", "TTG"]).dropna()
+    ax3.bar(np.arange(len(codons)), codons["mean"], color=FOCAL, width=0.6)
+    ax3.set_xticks(np.arange(len(codons)))
+    ax3.set_xticklabels(codons.index)
+    ax3.axhline(0, color=META_GREY, lw=0.8)
+    ax3.set_xlabel("start codon")
+    ax3.set_ylabel("mean total score")
+    ax3.set_title("ATG beats GTG — but not TTG")
+    # the bars run downwards, so the counts go at the far end of each bar
+    for i, (value, n) in enumerate(zip(codons["mean"], codons["n"])):
+        ax3.annotate(f"n={int(n):,}", (i, value), textcoords="offset points",
+                     xytext=(0, -3), ha="center", va="top", color=META_GREY,
+                     fontsize=mpl.rcParams["legend.fontsize"])
+    ax3.margins(y=0.22)
+    _letter(ax3, "c", dx=-0.38)
+    fig.tight_layout()
+    return fig
