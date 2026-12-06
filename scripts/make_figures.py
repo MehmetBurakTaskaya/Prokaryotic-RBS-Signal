@@ -50,6 +50,13 @@ def build() -> dict[str, "plt.Figure"]:
         pd.read_csv(RESULTS / "gc_motif_model.csv"),
         pd.read_csv(RESULTS / "gc_quartile_sd.csv"))
 
+    frame_by_phylum = RESULTS / "frame_by_phylum.csv"
+    if frame_by_phylum.exists():
+        out["phylum-prediction.png"] = figures.phylum_prediction(
+            pd.read_csv(frame_by_phylum),
+            pd.read_csv(RESULTS / "frame_variance_components.csv"),
+            pd.read_csv(RESULTS / "frame_gc_stratified.csv"))
+
     out["holdout.png"] = figures.holdout(
         pd.read_csv(RESULTS / "holdout_roc.csv"),
         pd.read_csv(RESULTS / "holdout_sd.csv"),

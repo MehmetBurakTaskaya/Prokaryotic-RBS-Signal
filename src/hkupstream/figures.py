@@ -301,60 +301,83 @@ def frequency_versus_breadth(breadth: pd.DataFrame):
 
 
 def phylum_prediction(by_phylum: pd.DataFrame, components: pd.DataFrame,
+                      stratified: pd.DataFrame,
                       named=("Bacteroidota", "Bacillota", "Cyanobacteriota")):
-    """The predicted phyla against the rest, and where the variation sits.
+    """A prediction made before the data existed, and the control that matters.
 
     The predictions in docs/prediction.md were committed before this dataset
-    existed, so the three named phyla are marked and the others are context.
+    was built, so the three named phyla are marked and the rest are context.
     A less negative score is a weaker ribosome binding site.
     """
-    fig, (ax1, ax2, ax3) = plt.subplots(
-        1, 3, figsize=(PAGE, 3.4), gridspec_kw={"width_ratios": [2.1, 1.25, 1.0]})
+    fig, axes = plt.subplots(2, 2, figsize=(PAGE, 7.0),
+                             gridspec_kw={"width_ratios": [1.5, 1.0],
+                                          "height_ratios": [1.35, 1.0]})
+    ax1, ax2, ax3, ax4 = axes[0, 0], axes[0, 1], axes[1, 0], axes[1, 1]
 
     table = by_phylum.sort_values("mean", ascending=False, ignore_index=True)
     y = np.arange(len(table))
-    colours = [FOCAL if p in named else NULL_GREY for p in table["phylum"]]
-    ax1.errorbar(table["mean"], y,
-                 xerr=[table["mean"] - table["ci_low"], table["ci_high"] - table["mean"]],
-                 fmt="none", ecolor=colours, elinewidth=1.3, capsize=2)
-    ax1.scatter(table["mean"], y, s=26, color=colours, zorder=3)
+    # errorbar takes one colour, not a list, so the two groups are drawn apart
+    is_named = table["phylum"].isin(named).to_numpy()
+    for mask, colour, size in ((~is_named, NULL_GREY, 18), (is_named, FOCAL, 30)):
+        if not mask.any():
+            continue
+        sub = table[mask]
+        ax1.errorbar(sub["mean"], y[mask],
+                     xerr=[sub["mean"] - sub["ci_low"], sub["ci_high"] - sub["mean"]],
+                     fmt="none", ecolor=colour, elinewidth=1.2, capsize=2)
+        ax1.scatter(sub["mean"], y[mask], s=size, color=colour, zorder=3)
     ax1.set_yticks(y)
     ax1.set_yticklabels([p if p in named else "" for p in table["phylum"]])
-    ax1.set_xlabel("mean total score (kcal/mol)")
-    ax1.set_title("Weaker sites                    stronger sites",
-                  fontsize=mpl.rcParams["legend.fontsize"], color=META_GREY)
-    ax1.invert_xaxis()
-    ax1.margins(y=0.03)
-    ax1.text(0.5, 1.09, "Shine–Dalgarno strength by phylum", transform=ax1.transAxes,
-             ha="center", fontsize=mpl.rcParams["axes.titlesize"])
-    _letter(ax1, "a", dx=-0.28)
+    ax1.axvline(0, color=META_GREY, lw=0.8, ls=":")
+    ax1.set_xlabel("mean total score (kcal/mol)  —  lower is a stronger site")
+    ax1.set_title(f"Shine–Dalgarno strength across {len(table)} phyla")
+    ax1.margins(y=0.02)
+    _letter(ax1, "a", dx=-0.30)
 
     marked = table[table["phylum"].isin(named)]
-    ax2.barh(np.arange(len(marked)), marked["median_opening"], color=FOCAL, height=0.55)
+    ax2.barh(np.arange(len(marked)), marked["median_opening"], color=FOCAL, height=0.5)
     ax2.set_yticks(np.arange(len(marked)))
     ax2.set_yticklabels(marked["phylum"])
-    ax2.set_xlabel("cost of opening\nthe site (kcal/mol)")
-    ax2.set_title("Accessibility")
+    ax2.set_xlabel("cost of opening the site (kcal/mol)")
+    ax2.set_title("P4: accessibility")
     ax2.invert_yaxis()
-    ax2.margins(x=0.12)
-    _letter(ax2, "b", dx=-0.42)
+    ax2.margins(x=0.16)
+    _letter(ax2, "b", dx=-0.52)
 
-    comp = components[components["level"] != "mean"].copy()
+    for phylum, colour, marker in (("Bacillota", FOCAL, "o"),
+                                   ("Bacteroidota", REGIME_COLOUR["dereplicated"], "s")):
+        sub = stratified[stratified["phylum"] == phylum]
+        ax3.plot(np.arange(len(sub)), sub["median"], marker + "-", color=colour,
+                 ms=5, lw=1.6, label=phylum)
+    labels = list(stratified[stratified["phylum"] == "Bacillota"]["gc_bin"])
+    ax3.set_xticks(np.arange(len(labels)))
+    ax3.set_xticklabels(labels, fontsize=mpl.rcParams["xtick.labelsize"])
+    ax3.axhline(0, color=META_GREY, lw=0.8, ls=":")
+    ax3.set_xlabel("window GC")
+    ax3.set_ylabel("median total score")
+    ax3.set_title("The gap is not GC: it holds in every stratum")
+    ax3.legend(loc="center left")
+    ax3.margins(0.06)
+    _letter(ax3, "c", dx=-0.22)
+
+    comp = components.copy()
     bottom = 0.0
     for _, row in comp.iterrows():
-        colour = FOCAL if row["level"] == "phylum" else (
-            REGIME_COLOUR["dereplicated"] if row["level"] == "order" else NULL_GREY)
-        ax3.bar([0], [row["share"]], bottom=bottom, color=colour, width=0.5)
-        if row["share"] > 0.06:
-            ax3.text(0, bottom + row["share"] / 2,
-                     f"{row['level'].split(' ')[0]}\n{100 * row['share']:.0f}%",
+        colour = (FOCAL if row["level"] == "phylum"
+                  else REGIME_COLOUR["dereplicated"] if row["level"] == "order"
+                  else NULL_GREY)
+        ax4.bar([0], [row["share"]], bottom=bottom, color=colour, width=0.45)
+        if row["share"] > 0.05:
+            ax4.text(0, bottom + row["share"] / 2,
+                     f"{row['level'].split(' ')[0]}  {100 * row['share']:.0f}%",
                      ha="center", va="center", color="white",
                      fontsize=mpl.rcParams["legend.fontsize"])
         bottom += row["share"]
-    ax3.set_xticks([])
-    ax3.set_ylim(0, 1)
-    ax3.set_ylabel("share of variance")
-    ax3.set_title("Where it sits")
-    _letter(ax3, "c", dx=-0.5)
+    ax4.set_xticks([])
+    ax4.set_xlim(-0.6, 0.6)
+    ax4.set_ylim(0, 1)
+    ax4.set_ylabel("share of variance")
+    ax4.set_title("P1: where it sits")
+    _letter(ax4, "d", dx=-0.52)
     fig.tight_layout()
     return fig
