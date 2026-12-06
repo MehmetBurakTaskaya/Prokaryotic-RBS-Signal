@@ -27,3 +27,24 @@ def test_cluster_bootstrap_interval_widens_with_clustered_data():
     _, lo_a, hi_a = cluster_bootstrap(values, one_per_cluster, seed=1)
     _, lo_b, hi_b = cluster_bootstrap(values, two_clusters, seed=1)
     assert (hi_b - lo_b) > (hi_a - lo_a)
+
+
+def test_enrichment_output_order_is_reproducible():
+    """Ties in q must not reorder the table between runs.
+
+    Every number can be identical and the file still change, which makes a
+    diff useless for telling a real change from a reshuffle.
+    """
+    from hkupstream.kmers import enrichment_from_null, null_pass
+
+    windows = ["AGGAGGTTACGCATTCACTAACAAATAGCTG",
+               "TTATTCACTAACAAATAGCTGGTGGAATATA",
+               "GCGTAATAAACTGTAGCAGGAAGGAACAGCA",
+               "GGTCGACTTGTCAGCGAGCTGAGGAACCCTA"] * 5
+    runs = []
+    for _ in range(3):
+        presence, _ = null_pass(windows, [4], "dinucleotide", 25, seed=3)
+        runs.append(enrichment_from_null(windows, 4, presence[4], min_sequences=2))
+    for other in runs[1:]:
+        assert list(runs[0]["kmer"]) == list(other["kmer"])
+        assert runs[0].equals(other)

@@ -76,8 +76,9 @@ def enrichment(windows: list[str], k: int, null: str, n_null: int, seed: int,
     out = pd.DataFrame(dict(kmer=keep, observed=observed, null_mean=null_mean,
                             null_sd=null_sd, ratio=ratio, p=p))
     out["q"] = benjamini_hochberg(out["p"].to_numpy())
-    return out.sort_values(["q", "p", "observed"], ascending=[True, True, False],
-                           ignore_index=True)
+    return out.sort_values(["q", "p", "observed", "kmer"],
+                           ascending=[True, True, False, True],
+                           kind="mergesort", ignore_index=True)
 
 
 def max_statistic_vs_null(windows: list[str], k: int, null: str, n_null: int, seed: int):
@@ -143,8 +144,13 @@ def enrichment_from_null(windows: list[str], k: int, null_presence: list,
                             null_sd=null_sd, ratio=ratio, p=p,
                             carriers=[raw[m] for m in keep]))
     out["q"] = benjamini_hochberg(out["p"].to_numpy())
-    return out.sort_values(["q", "p", "observed"], ascending=[True, True, False],
-                           ignore_index=True)
+    # Ties in q and p are common, and an unstable sort puts tied rows in a
+    # different order from run to run, so the file changes while every number
+    # in it stays the same.  A stable sort with the k-mer as the final key
+    # makes the output byte-identical across runs.
+    return out.sort_values(["q", "p", "observed", "kmer"],
+                           ascending=[True, True, False, True],
+                           kind="mergesort", ignore_index=True)
 
 
 def max_statistic_from_null(windows: list[str], k: int, null_maxima: list[int]) -> dict:
