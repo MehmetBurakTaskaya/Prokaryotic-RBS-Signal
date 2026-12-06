@@ -142,7 +142,7 @@ hepsinde ribozom bağlanma bölgesi aradı.
 ```bash
 pip install -e ".[dev]"
 bash scripts/run_all.sh          # çek (önbellekli), kur, denetle, çözümle, çiz
-pytest                           # 58 test
+pytest                           # 59 test
 ```
 
 Çekim adımı `data/interim/` altına JSON önbelleği yazıyor ve orada olanı bir daha
