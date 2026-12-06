@@ -76,7 +76,7 @@ yazılı olması.
 | Güven aralığı | yok | cinslere göre bootstrap; iç içe varyans bileşenleri |
 | Örnekleme çerçevesi | kayıtsız | yazılı bir kural ve ondan kurulmuş ikinci bir veri seti |
 | Öndeyi | yok | veri var olmadan yazılıp commit'lendi |
-| Yeniden üretilebilirlik | tek script, sabit yollar, çalışmayan bir indirici | `bash scripts/run_all.sh`, önbellekli çekim, sabit tohum, baytı baytına aynı çıktı, 69 test |
+| Yeniden üretilebilirlik | tek script, sabit yollar, çalışmayan bir indirici | `bash scripts/run_all.sh`, önbellekli çekim, sabit tohum, baytı baytına aynı çıktı, 84 test |
 
 Dizilerin kendisi sağlam çıktı: güncel NCBI koordinatlarından yeniden
 çekildiğinde **345 pencerenin 343'ü** 2023'tekilerle baz baz aynı. Farklı çıkan
