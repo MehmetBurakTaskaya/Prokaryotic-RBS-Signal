@@ -1,0 +1,3753 @@
+{
+"1183186": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_004578.1",
+"chrloc": "",
+"chrstart": 1708383,
+"chrstop": 1711904,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Pseudomonas syringae pv. tomato str. DC3000",
+"taxid": 223283
+},
+"1189969": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [
+{
+"chraccver": "NC_004603.1",
+"chrloc": "1",
+"chrstart": 2580224,
+"chrstop": 2577507,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Vibrio parahaemolyticus RIMD 2210633",
+"taxid": 223926
+},
+"1190074": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_004603.1",
+"chrloc": "1",
+"chrstart": 2694351,
+"chrstop": 2693308,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Vibrio parahaemolyticus RIMD 2210633",
+"taxid": 223926
+},
+"1190497": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_004603.1",
+"chrloc": "1",
+"chrstart": 3116920,
+"chrstop": 3112892,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Vibrio parahaemolyticus RIMD 2210633",
+"taxid": 223926
+},
+"12243146": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_017287.1",
+"chrloc": "",
+"chrstart": 801240,
+"chrstop": 797482,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Chlamydia psittaci 6BC",
+"taxid": 331636
+},
+"1255362": {
+"description": "DNA gyrase, subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_003197.2",
+"chrloc": "",
+"chrstart": 4041292,
+"chrstop": 4038867,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Salmonella enterica subsp. enterica serovar Typhimurium str. LT2",
+"taxid": 99287
+},
+"1255679": {
+"description": "RNA polymerase, beta subunit",
+"genomicinfo": [
+{
+"chraccver": "NC_003197.2",
+"chrloc": "",
+"chrstart": 4365910,
+"chrstop": 4369948,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Salmonella enterica subsp. enterica serovar Typhimurium str. LT2",
+"taxid": 99287
+},
+"2739175": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_002967.9",
+"chrloc": "",
+"chrstart": 2842761,
+"chrstop": 2839312,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Treponema denticola ATCC 35405",
+"taxid": 243275
+},
+"2740919": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_002967.9",
+"chrloc": "",
+"chrstart": 894980,
+"chrstop": 896224,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Treponema denticola ATCC 35405",
+"taxid": 243275
+},
+"29742195": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Leptospira santarosai serovar Shermani str. LT 821",
+"taxid": 758847
+},
+"29760320": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_010528.1",
+"chrloc": "1",
+"chrstart": 4269,
+"chrstop": 6794,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Cupriavidus taiwanensis LMG 19424",
+"taxid": 977880
+},
+"29762084": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_010528.1",
+"chrloc": "1",
+"chrstart": 841072,
+"chrstop": 844584,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Cupriavidus taiwanensis LMG 19424",
+"taxid": 977880
+},
+"29802116": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_015975.1",
+"chrloc": "",
+"chrstart": 841037,
+"chrstop": 842125,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Ligilactobacillus ruminis ATCC 27782",
+"taxid": 1069534
+},
+"29803412": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_015975.1",
+"chrloc": "",
+"chrstart": 4779,
+"chrstop": 6737,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Ligilactobacillus ruminis ATCC 27782",
+"taxid": 1069534
+},
+"31480339": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_009379.1",
+"chrloc": "",
+"chrstart": 2850,
+"chrstop": 5348,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Polynucleobacter asymbioticus QLW-P1DMWA-1",
+"taxid": 312153
+},
+"31480963": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_009379.1",
+"chrloc": "",
+"chrstart": 592923,
+"chrstop": 596537,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Polynucleobacter asymbioticus QLW-P1DMWA-1",
+"taxid": 312153
+},
+"3168456": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [
+{
+"chraccver": "NC_006461.1",
+"chrloc": "1",
+"chrstart": 664075,
+"chrstop": 662360,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Thermus thermophilus HB8",
+"taxid": 300852
+},
+"3168508": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_006461.1",
+"chrloc": "1",
+"chrstart": 1702679,
+"chrstop": 1701657,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Thermus thermophilus HB8",
+"taxid": 300852
+},
+"32488579": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_013891.1",
+"chrloc": "",
+"chrstart": 1529366,
+"chrstop": 1526040,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Listeria seeligeri serovar 1/2b str. SLCC3954",
+"taxid": 683837
+},
+"32489605": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_013891.1",
+"chrloc": "",
+"chrstart": 1334725,
+"chrstop": 1335771,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Listeria seeligeri serovar 1/2b str. SLCC3954",
+"taxid": 683837
+},
+"32803375": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_008027.1",
+"chrloc": "",
+"chrstart": 4345,
+"chrstop": 6765,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Pseudomonas entomophila L48",
+"taxid": 384676
+},
+"32807142": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_008027.1",
+"chrloc": "",
+"chrstart": 4421367,
+"chrstop": 4420300,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Pseudomonas entomophila L48",
+"taxid": 384676
+},
+"32807212": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_008027.1",
+"chrloc": "",
+"chrstart": 4488772,
+"chrstop": 4485248,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Pseudomonas entomophila L48",
+"taxid": 384676
+},
+"33081794": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Streptomyces acidiscabies 84-104",
+"taxid": 1116232
+},
+"33082398": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Streptomyces acidiscabies 84-104",
+"taxid": 1116232
+},
+"33088646": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Streptomyces acidiscabies 84-104",
+"taxid": 1116232
+},
+"33940920": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Edwardsiella anguillarum ET080813",
+"taxid": 667120
+},
+"36133659": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_014810.2",
+"chrloc": "",
+"chrstart": 885861,
+"chrstop": 884848,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Helicobacter felis ATCC 49179",
+"taxid": 936155
+},
+"36134659": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_014810.2",
+"chrloc": "",
+"chrstart": 1345596,
+"chrstop": 1343296,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Helicobacter felis ATCC 49179",
+"taxid": 936155
+},
+"36134929": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_014810.2",
+"chrloc": "",
+"chrstart": 971416,
+"chrstop": 974988,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Helicobacter felis ATCC 49179",
+"taxid": 936155
+},
+"3788897": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_007618.1",
+"chrloc": "I",
+"chrstart": 1196507,
+"chrstop": 1195422,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Brucella abortus 2308",
+"taxid": 359391
+},
+"3920377": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_007795.1",
+"chrloc": "",
+"chrstart": 522159,
+"chrstop": 525710,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Staphylococcus aureus subsp. aureus NCTC 8325",
+"taxid": 93061
+},
+"41359476": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [
+{
+"chraccver": "NC_008095.1",
+"chrloc": "",
+"chrstart": 2398713,
+"chrstop": 2401931,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Myxococcus xanthus DK 1622",
+"taxid": 246197
+},
+"41368843": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_007614.1",
+"chrloc": "",
+"chrstart": 3156,
+"chrstop": 5588,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Nitrosospira multiformis ATCC 25196",
+"taxid": 323848
+},
+"41368859": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_007614.1",
+"chrloc": "",
+"chrstart": 18528,
+"chrstop": 19547,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Nitrosospira multiformis ATCC 25196",
+"taxid": 323848
+},
+"41371439": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_007614.1",
+"chrloc": "",
+"chrstart": 3134741,
+"chrstop": 3138265,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Nitrosospira multiformis ATCC 25196",
+"taxid": 323848
+},
+"42290464": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Rossellomorea marisflavi",
+"taxid": 189381
+},
+"45124609": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_009505.1",
+"chrloc": "I",
+"chrstart": 1220241,
+"chrstop": 1216108,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Brucella ovis ATCC 25840",
+"taxid": 444178
+},
+"45125408": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [
+{
+"chraccver": "NC_009505.1",
+"chrloc": "I",
+"chrstart": 2089854,
+"chrstop": 2092733,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Brucella ovis ATCC 25840",
+"taxid": 444178
+},
+"45161601": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [
+{
+"chraccver": "NC_006156.1",
+"chrloc": "linear",
+"chrstart": 846377,
+"chrstop": 849028,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Borreliella bavariensis PBi",
+"taxid": 290434
+},
+"45425530": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_015848.1",
+"chrloc": "",
+"chrstart": 1779979,
+"chrstop": 1783533,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Mycobacterium canettii CIPT 140010059",
+"taxid": 1048245
+},
+"45426826": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [
+{
+"chraccver": "NC_015848.1",
+"chrloc": "",
+"chrstart": 3206506,
+"chrstop": 3203804,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Mycobacterium canettii CIPT 140010059",
+"taxid": 1048245
+},
+"45565810": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Yersinia rohdei",
+"taxid": 29485
+},
+"45572454": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Yersinia aldovae 670-83",
+"taxid": 1453495
+},
+"45666378": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Cronobacter dublinensis subsp. dublinensis LMG 23823",
+"taxid": 1159554
+},
+"45795373": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Enterobacter roggenkampii",
+"taxid": 1812935
+},
+"45814901": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Enterobacter ludwigii",
+"taxid": 299767
+},
+"48973268": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Sinorhizobium fredii CCBAU 25509",
+"taxid": 1128330
+},
+"55559123": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Achromobacter ruhlandii",
+"taxid": 72557
+},
+"56075094": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Pseudomonas yamanorum",
+"taxid": 515393
+},
+"56268749": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Alteromonas macleodii",
+"taxid": 28108
+},
+"56314043": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Achromobacter insolitus",
+"taxid": 217204
+},
+"56440451": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_014330.1",
+"chrloc": "",
+"chrstart": 2079451,
+"chrstop": 2080641,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Brachyspira pilosicoli 95/1000",
+"taxid": 759914
+},
+"56527935": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Burkholderia pseudomallei",
+"taxid": 28450
+},
+"56618782": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Bordetella hinzii",
+"taxid": 103855
+},
+"56730929": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Cronobacter sakazakii",
+"taxid": 28141
+},
+"57204032": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_018406.1",
+"chrloc": "",
+"chrstart": 961748,
+"chrstop": 959802,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Mycoplasmoides gallisepticum VA94_7994-1-7P",
+"taxid": 1159197
+},
+"57207089": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Pectobacterium atrosepticum",
+"taxid": 29471
+},
+"57207441": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Pectobacterium atrosepticum",
+"taxid": 29471
+},
+"57244339": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Pectobacterium brasiliense",
+"taxid": 180957
+},
+"57268046": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [
+{
+"chraccver": "NC_017554.1",
+"chrloc": "",
+"chrstart": 2156307,
+"chrstop": 2155309,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Pantoea ananatis PA13",
+"taxid": 1095774
+},
+"57290180": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Phaeobacter inhibens",
+"taxid": 221822
+},
+"57451903": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Rickettsia japonica",
+"taxid": 35790
+},
+"57664816": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_015567.1",
+"chrloc": "",
+"chrstart": 3876,
+"chrstop": 6290,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Serratia plymuthica AS9",
+"taxid": 768492
+},
+"57665054": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_015567.1",
+"chrloc": "",
+"chrstart": 268367,
+"chrstop": 272395,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Serratia plymuthica AS9",
+"taxid": 768492
+},
+"57665251": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [
+{
+"chraccver": "NC_015567.1",
+"chrloc": "",
+"chrstart": 476058,
+"chrstop": 478745,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Serratia plymuthica AS9",
+"taxid": 768492
+},
+"57667527": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [
+{
+"chraccver": "NC_015567.1",
+"chrloc": "",
+"chrstart": 2958928,
+"chrstop": 2959923,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Serratia plymuthica AS9",
+"taxid": 768492
+},
+"57668706": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_015567.1",
+"chrloc": "",
+"chrstart": 4236109,
+"chrstop": 4232621,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Serratia plymuthica AS9",
+"taxid": 768492
+},
+"57907127": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Yersinia frederiksenii ATCC 33641",
+"taxid": 349966
+},
+"57969423": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "[Clostridium] symbiosum",
+"taxid": 1512
+},
+"57976511": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [
+{
+"chraccver": "NC_017168.1",
+"chrloc": "",
+"chrstart": 3334087,
+"chrstop": 3335082,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Yersinia pestis A1122",
+"taxid": 1035377
+},
+"58533322": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Pseudomonas asiatica",
+"taxid": 2219225
+},
+"58724539": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Trichormus variabilis 0441",
+"taxid": 375899
+},
+"60201048": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_008817.1",
+"chrloc": "",
+"chrstart": 1606993,
+"chrstop": 1605026,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Prochlorococcus marinus str. MIT 9515",
+"taxid": 167542
+},
+"60201509": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_008817.1",
+"chrloc": "",
+"chrstart": 1531997,
+"chrstop": 1533109,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Prochlorococcus marinus str. MIT 9515",
+"taxid": 167542
+},
+"60778841": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Edwardsiella tarda",
+"taxid": 636
+},
+"60899526": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Citrobacter freundii",
+"taxid": 546
+},
+"60924583": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Bacteroides thetaiotaomicron",
+"taxid": 818
+},
+"61036693": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_018631.1",
+"chrloc": "",
+"chrstart": 4406,
+"chrstop": 6415,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Leuconostoc gelidum JB7",
+"taxid": 1229756
+},
+"61150141": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Nocardia seriolae",
+"taxid": 37332
+},
+"61266543": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Rodentibacter pneumotropicus",
+"taxid": 758
+},
+"61359089": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Pseudoalteromonas rubra",
+"taxid": 43658
+},
+"61433389": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Roseburia intestinalis L1-82",
+"taxid": 536231
+},
+"61510169": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_016818.1",
+"chrloc": "",
+"chrstart": 4102,
+"chrstop": 6516,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Rahnella aquatilis CIP 78.65 = ATCC 33071",
+"taxid": 745277
+},
+"61510847": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_016818.1",
+"chrloc": "",
+"chrstart": 767727,
+"chrstop": 768791,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Rahnella aquatilis CIP 78.65 = ATCC 33071",
+"taxid": 745277
+},
+"61511053": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_016818.1",
+"chrloc": "",
+"chrstart": 984239,
+"chrstop": 987721,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Rahnella aquatilis CIP 78.65 = ATCC 33071",
+"taxid": 745277
+},
+"61512246": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [
+{
+"chraccver": "NC_016818.1",
+"chrloc": "",
+"chrstart": 2309449,
+"chrstop": 2308451,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Rahnella aquatilis CIP 78.65 = ATCC 33071",
+"taxid": 745277
+},
+"61766063": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Serratia rubidaea",
+"taxid": 61652
+},
+"61858825": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Enterocloster bolteae",
+"taxid": 208479
+},
+"6215550": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_010572.1",
+"chrloc": "",
+"chrstart": 3374369,
+"chrstop": 3370884,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Streptomyces griseus subsp. griseus NBRC 13350",
+"taxid": 455632
+},
+"64070621": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Bradyrhizobium japonicum",
+"taxid": 375
+},
+"64077348": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Corallococcus exiguus",
+"taxid": 83462
+},
+"64149402": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Priestia megaterium",
+"taxid": 1404
+},
+"64207279": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Serratia liquefaciens",
+"taxid": 614
+},
+"64295825": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Klebsiella quasipneumoniae",
+"taxid": 1463165
+},
+"64307962": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Serratia ureilytica",
+"taxid": 300181
+},
+"64337816": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Klebsiella grimontii",
+"taxid": 2058152
+},
+"66260137": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_012751.1",
+"chrloc": "",
+"chrstart": 216550,
+"chrstop": 213068,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Candidatus Hamiltonella defensa 5AT (Acyrthosiphon pisum)",
+"taxid": 572265
+},
+"66279935": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_018507.1",
+"chrloc": "",
+"chrstart": 85901,
+"chrstop": 89968,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Candidatus Portiera aleyrodidarum BT-B-HRs",
+"taxid": 1206109
+},
+"66285617": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Candidatus Liberibacter asiaticus",
+"taxid": 34021
+},
+"66286011": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Candidatus Liberibacter asiaticus",
+"taxid": 34021
+},
+"66295145": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_007205.1",
+"chrloc": "",
+"chrstart": 625821,
+"chrstop": 626972,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Candidatus Pelagibacter ubique HTCC1062",
+"taxid": 335992
+},
+"66295399": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_007205.1",
+"chrloc": "",
+"chrstart": 869737,
+"chrstop": 873153,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Candidatus Pelagibacter ubique HTCC1062",
+"taxid": 335992
+},
+"66320455": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Bacillus velezensis",
+"taxid": 492670
+},
+"66321948": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Bacillus velezensis",
+"taxid": 492670
+},
+"66361724": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Bacillus altitudinis",
+"taxid": 293387
+},
+"66363163": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Bacillus altitudinis",
+"taxid": 293387
+},
+"66398729": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Acinetobacter baumannii",
+"taxid": 470
+},
+"66455671": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Enterococcus faecium",
+"taxid": 1352
+},
+"66508288": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Escherichia albertii",
+"taxid": 208962
+},
+"66514057": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Paraburkholderia fungorum",
+"taxid": 134537
+},
+"66538662": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_017761.1",
+"chrloc": "",
+"chrstart": 189259,
+"chrstop": 185594,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Helicobacter cinaedi PAGU611",
+"taxid": 1172562
+},
+"66540493": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_017761.1",
+"chrloc": "",
+"chrstart": 2061602,
+"chrstop": 2059284,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Helicobacter cinaedi PAGU611",
+"taxid": 1172562
+},
+"66560355": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Klebsiella michiganensis",
+"taxid": 1134687
+},
+"66603364": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Klebsiella aerogenes",
+"taxid": 548
+},
+"66653346": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_010793.1",
+"chrloc": "",
+"chrstart": 1425146,
+"chrstop": 1421442,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Orientia tsutsugamushi str. Ikeda",
+"taxid": 334380
+},
+"66674334": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Shigella sonnei",
+"taxid": 624
+},
+"66714245": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Serratia marcescens",
+"taxid": 615
+},
+"66716729": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Serratia marcescens",
+"taxid": 615
+},
+"66753485": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Neisseria gonorrhoeae",
+"taxid": 485
+},
+"66800495": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Pectobacterium parmentieri",
+"taxid": 1905730
+},
+"66802525": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Pectobacterium parmentieri",
+"taxid": 1905730
+},
+"66805952": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Streptococcus pneumoniae",
+"taxid": 1313
+},
+"66807012": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Streptococcus pneumoniae",
+"taxid": 1313
+},
+"66807024": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Streptococcus pneumoniae",
+"taxid": 1313
+},
+"66818679": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Streptococcus mutans",
+"taxid": 1309
+},
+"66825694": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Pantoea agglomerans",
+"taxid": 549
+},
+"66841484": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Yersinia pseudotuberculosis IP 32953",
+"taxid": 273123
+},
+"66878222": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Yersinia ruckeri",
+"taxid": 29486
+},
+"66880921": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Yersinia ruckeri",
+"taxid": 29486
+},
+"66885141": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Streptococcus agalactiae",
+"taxid": 1311
+},
+"66885356": {
+"description": "pseudo",
+"genomicinfo": [],
+"name": "infB",
+"species": "Streptococcus agalactiae",
+"taxid": 1311
+},
+"66916076": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Streptococcus canis",
+"taxid": 1329
+},
+"66920523": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Vibrio coralliilyticus",
+"taxid": 190893
+},
+"66962305": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Weissella cibaria",
+"taxid": 137591
+},
+"66966347": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Vibrio vulnificus",
+"taxid": 672
+},
+"67180247": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_014541.1",
+"chrloc": "",
+"chrstart": 3901,
+"chrstop": 6318,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Ferrimonas balearica DSM 9799",
+"taxid": 550540
+},
+"67181097": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_014541.1",
+"chrloc": "",
+"chrstart": 938950,
+"chrstop": 939990,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Ferrimonas balearica DSM 9799",
+"taxid": 550540
+},
+"67181213": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_014541.1",
+"chrloc": "",
+"chrstart": 1057793,
+"chrstop": 1061290,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Ferrimonas balearica DSM 9799",
+"taxid": 550540
+},
+"67388408": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_004551.1",
+"chrloc": "",
+"chrstart": 716564,
+"chrstop": 715251,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Tropheryma whipplei TW08/27",
+"taxid": 218496
+},
+"67405798": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Xanthomonas arboricola pv. juglandis",
+"taxid": 195709
+},
+"67448117": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_011963.1",
+"chrloc": "1",
+"chrstart": 2788636,
+"chrstop": 2791071,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Cereibacter sphaeroides KD131",
+"taxid": 557760
+},
+"67449032": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_011958.1",
+"chrloc": "2",
+"chrstart": 661506,
+"chrstop": 658015,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Cereibacter sphaeroides KD131",
+"taxid": 557760
+},
+"67525589": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Cytobacillus firmus",
+"taxid": 1399
+},
+"67744738": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Acinetobacter guillouiae",
+"taxid": 106649
+},
+"6801296": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [
+{
+"chraccver": "NC_010554.1",
+"chrloc": "",
+"chrstart": 1595946,
+"chrstop": 1596941,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Proteus mirabilis HI4320",
+"taxid": 529507
+},
+"69419007": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Actinobacillus pleuropneumoniae",
+"taxid": 715
+},
+"69432602": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Coprococcus eutactus ATCC 27759",
+"taxid": 411474
+},
+"69449609": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Clostridium perfringens",
+"taxid": 1502
+},
+"69450386": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Clostridium perfringens",
+"taxid": 1502
+},
+"69464454": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Acinetobacter bereziniae",
+"taxid": 106648
+},
+"69467656": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Acinetobacter indicus",
+"taxid": 756892
+},
+"69471434": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Escherichia marmotae",
+"taxid": 1499973
+},
+"69478967": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Bacteroides xylanisolvens",
+"taxid": 371601
+},
+"69486395": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Citrobacter werkmanii",
+"taxid": 67827
+},
+"69504587": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Bacteroides nordii",
+"taxid": 291645
+},
+"69518589": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539",
+"taxid": 243230
+},
+"69519653": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Bacillus pumilus",
+"taxid": 1408
+},
+"69588208": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Bacteroides faecis",
+"taxid": 674529
+},
+"69610407": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Enterobacter kobei",
+"taxid": 208224
+},
+"69647484": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Vibrio lentus",
+"taxid": 136468
+},
+"69678680": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Morganella morganii",
+"taxid": 582
+},
+"69680375": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Morganella morganii",
+"taxid": 582
+},
+"69720601": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Vibrio cholerae",
+"taxid": 666
+},
+"69720937": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Vibrio cholerae",
+"taxid": 666
+},
+"69733259": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Klebsiella variicola",
+"taxid": 244366
+},
+"69735951": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Klebsiella variicola",
+"taxid": 244366
+},
+"69792545": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Klebsiella oxytoca",
+"taxid": 571
+},
+"69839813": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Phocaeicola vulgatus",
+"taxid": 821
+},
+"69873814": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Streptomyces anulatus",
+"taxid": 1892
+},
+"69900076": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Streptococcus pyogenes",
+"taxid": 1314
+},
+"69900430": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Streptococcus pyogenes",
+"taxid": 1314
+},
+"70046608": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Faecalicatena contorta",
+"taxid": 39482
+},
+"70081700": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Aeromonas caviae",
+"taxid": 648
+},
+"7036751": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_011567.1",
+"chrloc": "",
+"chrstart": 529373,
+"chrstop": 532594,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Anoxybacillus flavithermus WK1",
+"taxid": 491915
+},
+"72405786": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Raoultella planticola",
+"taxid": 575
+},
+"72418364": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Pseudomonas juntendi",
+"taxid": 2666183
+},
+"72424985": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Rhodanobacter denitrificans",
+"taxid": 666685
+},
+"72427330": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Rhodanobacter denitrificans",
+"taxid": 666685
+},
+"72520945": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Elizabethkingia meningoseptica",
+"taxid": 238
+},
+"72534163": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Enterobacter hormaechei",
+"taxid": 158836
+},
+"72831645": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Enterobacter sichuanensis",
+"taxid": 2071710
+},
+"72988622": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_012988.1",
+"chrloc": "",
+"chrstart": 1391115,
+"chrstop": 1394636,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Methylorubrum extorquens DM4",
+"taxid": 661410
+},
+"73000717": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Kerstersia gyiorum",
+"taxid": 206506
+},
+"73799002": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Citrobacter europaeus",
+"taxid": 1914243
+},
+"7398100": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_012026.1",
+"chrloc": "",
+"chrstart": 587140,
+"chrstop": 584759,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Anaplasma marginale str. Florida",
+"taxid": 320483
+},
+"7398780": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_012026.1",
+"chrloc": "",
+"chrstart": 68316,
+"chrstop": 69389,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Anaplasma marginale str. Florida",
+"taxid": 320483
+},
+"7410472": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_012039.1",
+"chrloc": "",
+"chrstart": 854090,
+"chrstop": 850497,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Campylobacter lari RM2100",
+"taxid": 306263
+},
+"74898266": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Dietzia cinnamea NBRC 102147",
+"taxid": 1223524
+},
+"75057662": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Escherichia fergusonii",
+"taxid": 564
+},
+"75083262": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Bacillus paranthracis",
+"taxid": 2026186
+},
+"75145722": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Enterobacter cloacae",
+"taxid": 550
+},
+"75161927": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Roseburia inulinivorans DSM 16841",
+"taxid": 622312
+},
+"75171846": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Shigella dysenteriae",
+"taxid": 622
+},
+"75263915": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Francisella tularensis subsp. novicida D9876",
+"taxid": 1450527
+},
+"75264019": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Francisella tularensis subsp. novicida D9876",
+"taxid": 1450527
+},
+"75264380": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Francisella tularensis subsp. novicida D9876",
+"taxid": 1450527
+},
+"76197256": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Helicobacter heilmannii",
+"taxid": 35817
+},
+"76401216": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_007604.1",
+"chrloc": "",
+"chrstart": 2571011,
+"chrstop": 2572948,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Synechococcus elongatus PCC 7942 = FACHB-805",
+"taxid": 1140
+},
+"76428374": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Bacillus siamensis KCTC 13613",
+"taxid": 1177185
+},
+"76458761": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_008786.1",
+"chrloc": "",
+"chrstart": 3320,
+"chrstop": 5926,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Verminephrobacter eiseniae EF01-2",
+"taxid": 391735
+},
+"76462789": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_008786.1",
+"chrloc": "",
+"chrstart": 4962188,
+"chrstop": 4958628,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Verminephrobacter eiseniae EF01-2",
+"taxid": 391735
+},
+"76624519": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Clostridium pasteurianum",
+"taxid": 1501
+},
+"76980660": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Bacillus mojavensis",
+"taxid": 72360
+},
+"77190754": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Limosilactobacillus reuteri",
+"taxid": 1598
+},
+"77195802": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Paraburkholderia aspalathi",
+"taxid": 1324617
+},
+"77235269": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Rossellomorea vietnamensis",
+"taxid": 218284
+},
+"77253214": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_011184.1",
+"chrloc": "I",
+"chrstart": 2206772,
+"chrstop": 2203293,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Aliivibrio fischeri MJ11",
+"taxid": 388396
+},
+"77298711": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Streptococcus vestibularis",
+"taxid": 1343
+},
+"77314568": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Staphylococcus capitis subsp. capitis",
+"taxid": 72758
+},
+"77329207": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Yersinia enterocolitica",
+"taxid": 630
+},
+"77457674": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Roseburia hominis",
+"taxid": 301301
+},
+"77849600": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Barnesiella intestinihominis YIT 11860",
+"taxid": 742726
+},
+"77849711": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Barnesiella intestinihominis YIT 11860",
+"taxid": 742726
+},
+"78082102": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Dysgonomonas mossii DSM 22836",
+"taxid": 742767
+},
+"78082468": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Dysgonomonas mossii DSM 22836",
+"taxid": 742767
+},
+"78083417": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Dysgonomonas mossii DSM 22836",
+"taxid": 742767
+},
+"78085885": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Bilophila wadsworthia 3_1_6",
+"taxid": 563192
+},
+"78087348": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Bilophila wadsworthia 3_1_6",
+"taxid": 563192
+},
+"78090380": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_012704.1",
+"chrloc": "",
+"chrstart": 5895,
+"chrstop": 7943,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Corynebacterium kroppenstedtii DSM 44385",
+"taxid": 645127
+},
+"78148967": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_017094.1",
+"chrloc": "",
+"chrstart": 1210620,
+"chrstop": 1207048,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Leptospirillum ferrooxidans C2-3",
+"taxid": 1162668
+},
+"78175255": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Limosilactobacillus oris",
+"taxid": 1632
+},
+"78191394": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_015510.1",
+"chrloc": "",
+"chrstart": 1841811,
+"chrstop": 1838275,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Haliscomenobacter hydrossis DSM 1100",
+"taxid": 760192
+},
+"78192342": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_015510.1",
+"chrloc": "",
+"chrstart": 3199196,
+"chrstop": 3200257,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Haliscomenobacter hydrossis DSM 1100",
+"taxid": 760192
+},
+"78192571": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_015510.1",
+"chrloc": "",
+"chrstart": 3488105,
+"chrstop": 3486138,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Haliscomenobacter hydrossis DSM 1100",
+"taxid": 760192
+},
+"78236742": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Desulfovibrio piger",
+"taxid": 901
+},
+"78236944": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Desulfovibrio piger",
+"taxid": 901
+},
+"78237499": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Desulfovibrio piger",
+"taxid": 901
+},
+"78241793": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_017464.1",
+"chrloc": "",
+"chrstart": 4497,
+"chrstop": 6494,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Ignavibacterium album JCM 16511",
+"taxid": 945713
+},
+"78242485": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_017464.1",
+"chrloc": "",
+"chrstart": 840421,
+"chrstop": 843879,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Ignavibacterium album JCM 16511",
+"taxid": 945713
+},
+"78243006": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_017464.1",
+"chrloc": "",
+"chrstart": 1531364,
+"chrstop": 1532434,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Ignavibacterium album JCM 16511",
+"taxid": 945713
+},
+"78277645": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Dialister invisus DSM 15470",
+"taxid": 592028
+},
+"78282414": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Achromobacter spanius",
+"taxid": 217203
+},
+"78306979": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Subdoligranulum variabile",
+"taxid": 214851
+},
+"78312480": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Candidatus Microthrix parvicella RN1",
+"taxid": 1229780
+},
+"78314078": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Candidatus Microthrix parvicella RN1",
+"taxid": 1229780
+},
+"78336491": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Leyella stercorea DSM 18206",
+"taxid": 1002367
+},
+"78338703": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Succinatimonas hippei YIT 12066",
+"taxid": 762983
+},
+"78339246": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Succinatimonas hippei YIT 12066",
+"taxid": 762983
+},
+"78348916": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_014960.1",
+"chrloc": "",
+"chrstart": 471664,
+"chrstop": 473583,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Anaerolinea thermophila UNI-1",
+"taxid": 926569
+},
+"78366260": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Veillonella dispar",
+"taxid": 39778
+},
+"78418855": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Fusobacterium periodonticum ATCC 33693",
+"taxid": 546275
+},
+"78419465": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Fusobacterium periodonticum ATCC 33693",
+"taxid": 546275
+},
+"78431609": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Eubacterium plexicaudatum ASF492",
+"taxid": 1235802
+},
+"78436259": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Eubacterium plexicaudatum ASF492",
+"taxid": 1235802
+},
+"78489822": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_014734.1",
+"chrloc": "",
+"chrstart": 249041,
+"chrstop": 248019,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Paludibacter propionicigenes WB4",
+"taxid": 694427
+},
+"78491236": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_014734.1",
+"chrloc": "",
+"chrstart": 2019440,
+"chrstop": 2021404,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Paludibacter propionicigenes WB4",
+"taxid": 694427
+},
+"78491339": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_014734.1",
+"chrloc": "",
+"chrstart": 2153744,
+"chrstop": 2157541,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Paludibacter propionicigenes WB4",
+"taxid": 694427
+},
+"78494737": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_014833.1",
+"chrloc": "",
+"chrstart": 2475699,
+"chrstop": 2474503,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Ruminococcus albus 7 = DSM 20455",
+"taxid": 697329
+},
+"78497882": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Segatella salivae F0493",
+"taxid": 1395125
+},
+"78512119": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_014363.1",
+"chrloc": "",
+"chrstart": 781113,
+"chrstop": 785021,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Olsenella uli DSM 7084",
+"taxid": 633147
+},
+"78512380": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_014363.1",
+"chrloc": "",
+"chrstart": 1082192,
+"chrstop": 1081098,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Olsenella uli DSM 7084",
+"taxid": 633147
+},
+"78515823": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Mitsuokella multacida",
+"taxid": 52226
+},
+"78529743": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Prevotella bivia DSM 20514",
+"taxid": 868129
+},
+"78565253": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_018178.1",
+"chrloc": "",
+"chrstart": 257390,
+"chrstop": 253611,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Melioribacter roseus P3M-2",
+"taxid": 1191523
+},
+"78565321": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_018178.1",
+"chrloc": "",
+"chrstart": 333329,
+"chrstop": 329868,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Melioribacter roseus P3M-2",
+"taxid": 1191523
+},
+"78566024": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_018178.1",
+"chrloc": "",
+"chrstart": 1204905,
+"chrstop": 1206896,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Melioribacter roseus P3M-2",
+"taxid": 1191523
+},
+"78566663": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [
+{
+"chraccver": "NC_018178.1",
+"chrloc": "",
+"chrstart": 2012366,
+"chrstop": 2015050,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Melioribacter roseus P3M-2",
+"taxid": 1191523
+},
+"78567344": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_018178.1",
+"chrloc": "",
+"chrstart": 2858326,
+"chrstop": 2859375,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Melioribacter roseus P3M-2",
+"taxid": 1191523
+},
+"78569000": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Megasphaera micronuciformis F0359",
+"taxid": 706434
+},
+"78583508": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [],
+"name": "dnaE",
+"species": "Paraprevotella clara",
+"taxid": 454154
+},
+"78584907": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Hoylesella nanceiensis",
+"taxid": 425941
+},
+"79053805": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Providencia thailandensis",
+"taxid": 990144
+},
+"79230662": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Achromobacter mucicolens",
+"taxid": 1389922
+},
+"79508658": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Serratia nevei",
+"taxid": 2703794
+},
+"79801226": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [
+{
+"chraccver": "NC_013504.1",
+"chrloc": "",
+"chrstart": 702373,
+"chrstop": 705015,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Lactobacillus johnsonii FI9785",
+"taxid": 633699
+},
+"79801749": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_013504.1",
+"chrloc": "",
+"chrstart": 1290644,
+"chrstop": 1289553,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Lactobacillus johnsonii FI9785",
+"taxid": 633699
+},
+"79812492": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Paenibacillus alvei",
+"taxid": 44250
+},
+"79843432": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Peptostreptococcus anaerobius 653-L",
+"taxid": 596329
+},
+"79873167": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [],
+"name": "gapA",
+"species": "Providencia stuartii",
+"taxid": 588
+},
+"79900806": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Streptomyces noursei",
+"taxid": 1971
+},
+"79937799": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_009882.1",
+"chrloc": "",
+"chrstart": 1073264,
+"chrstop": 1074295,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Rickettsia rickettsii str. 'Sheila Smith'",
+"taxid": 392021
+},
+"79939241": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [],
+"name": "infB",
+"species": "Taylorella equigenitalis",
+"taxid": 29575
+},
+"79939802": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [],
+"name": "rpoB",
+"species": "Taylorella equigenitalis",
+"taxid": 29575
+},
+"80024391": {
+"description": "DNA topoisomerase (ATP-hydrolyzing) subunit B",
+"genomicinfo": [],
+"name": "gyrB",
+"species": "Lactococcus formosensis",
+"taxid": 1281486
+},
+"80814768": {
+"description": "recombinase RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_013124.1",
+"chrloc": "",
+"chrstart": 662100,
+"chrstop": 663140,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Acidimicrobium ferrooxidans DSM 10331",
+"taxid": 525909
+},
+"80815635": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_013124.1",
+"chrloc": "",
+"chrstart": 1727455,
+"chrstop": 1731024,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Acidimicrobium ferrooxidans DSM 10331",
+"taxid": 525909
+},
+"80986802": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Ligilactobacillus saerimneri 30a",
+"taxid": 1227363
+},
+"81473227": {
+"description": "recombinase RecA",
+"genomicinfo": [],
+"name": "recA",
+"species": "Gluconobacter japonicus",
+"taxid": 376620
+},
+"881695": {
+"description": "translation initiation factor IF-2",
+"genomicinfo": [
+{
+"chraccver": "NC_002516.2",
+"chrloc": "",
+"chrstart": 5329948,
+"chrstop": 5327426,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Pseudomonas aeruginosa PAO1",
+"taxid": 208964
+},
+"882829": {
+"description": "glyceraldehyde 3-phosphate dehydrogenase",
+"genomicinfo": [
+{
+"chraccver": "NC_002516.2",
+"chrloc": "",
+"chrstart": 3587432,
+"chrstop": 3588436,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Pseudomonas aeruginosa PAO1",
+"taxid": 208964
+},
+"887081": {
+"description": "DNA gyrase subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_000962.3",
+"chrloc": "",
+"chrstart": 5239,
+"chrstop": 7266,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Mycobacterium tuberculosis H37Rv",
+"taxid": 83332
+},
+"888164": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_000962.3",
+"chrloc": "",
+"chrstart": 759806,
+"chrstop": 763324,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Mycobacterium tuberculosis H37Rv",
+"taxid": 83332
+},
+"888371": {
+"description": "recombinase A",
+"genomicinfo": [
+{
+"chraccver": "NC_000962.3",
+"chrloc": "",
+"chrstart": 3051423,
+"chrstop": 3049051,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Mycobacterium tuberculosis H37Rv",
+"taxid": 83332
+},
+"8914474": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [
+{
+"chraccver": "NC_013961.1",
+"chrloc": "",
+"chrstart": 2038366,
+"chrstop": 2039361,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Erwinia amylovora CFBP1430",
+"taxid": 665029
+},
+"905692": {
+"description": "glyceraldehyde 3-phosphate dehydrogenase",
+"genomicinfo": [
+{
+"chraccver": "NC_002163.1",
+"chrloc": "",
+"chrstart": 1338344,
+"chrstop": 1337346,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819",
+"taxid": 192222
+},
+"928009": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_003103.1",
+"chrloc": "",
+"chrstart": 179173,
+"chrstop": 183294,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Rickettsia conorii str. Malish 7",
+"taxid": 272944
+},
+"928363": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_003103.1",
+"chrloc": "",
+"chrstart": 1109208,
+"chrstop": 1105663,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Rickettsia conorii str. Malish 7",
+"taxid": 272944
+},
+"936335": {
+"description": "RNA polymerase (beta subunit)",
+"genomicinfo": [
+{
+"chraccver": "NC_000964.3",
+"chrloc": "",
+"chrstart": 121918,
+"chrstop": 125499,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Bacillus subtilis subsp. subtilis str. 168",
+"taxid": 224308
+},
+"9382695": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_014259.1",
+"chrloc": "",
+"chrstart": 2436780,
+"chrstop": 2440343,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Acinetobacter oleivorans DR1",
+"taxid": 436717
+},
+"9384040": {
+"description": "DNA-directed RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_014259.1",
+"chrloc": "",
+"chrstart": 3840674,
+"chrstop": 3836586,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Acinetobacter oleivorans DR1",
+"taxid": 436717
+},
+"938627": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase (NAD-dependent, glycolytic)",
+"genomicinfo": [
+{
+"chraccver": "NC_000964.3",
+"chrloc": "",
+"chrstart": 3482704,
+"chrstop": 3481697,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Bacillus subtilis subsp. subtilis str. 168",
+"taxid": 224308
+},
+"939497": {
+"description": "multifunctional SOS repair factor",
+"genomicinfo": [
+{
+"chraccver": "NC_000964.3",
+"chrloc": "",
+"chrstart": 1764644,
+"chrstop": 1765690,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Bacillus subtilis subsp. subtilis str. 168",
+"taxid": 224308
+},
+"944750": {
+"description": "chaperone protein DnaK",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 12162,
+"chrstop": 14078,
+"exoncount": ""
+}
+],
+"name": "dnaK",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"944786": {
+"description": "cell division protein FtsZ",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 105304,
+"chrstop": 106455,
+"exoncount": ""
+}
+],
+"name": "ftsZ",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"944790": {
+"description": "dihydrofolate reductase",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 49822,
+"chrstop": 50301,
+"exoncount": ""
+}
+],
+"name": "folA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"944821": {
+"description": "protein translocation ATPase",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 108278,
+"chrstop": 110983,
+"exoncount": ""
+}
+],
+"name": "secA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"944877": {
+"description": "DNA polymerase III subunit alpha",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 205125,
+"chrstop": 208607,
+"exoncount": ""
+}
+],
+"name": "dnaE",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"944922": {
+"description": "DNA polymerase IV",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 250897,
+"chrstop": 251952,
+"exoncount": ""
+}
+],
+"name": "dinB",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945006": {
+"description": "beta-galactosidase",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 366304,
+"chrstop": 363230,
+"exoncount": ""
+}
+],
+"name": "lacZ",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945007": {
+"description": "DNA-binding transcriptional repressor LacI",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 367509,
+"chrstop": 366427,
+"exoncount": ""
+}
+],
+"name": "lacI",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945041": {
+"description": "alkaline phosphatase",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 401746,
+"chrstop": 403161,
+"exoncount": ""
+}
+],
+"name": "phoA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945053": {
+"description": "",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 2755592,
+"chrstop": 2755954,
+"exoncount": ""
+}
+],
+"name": "ssrA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945082": {
+"description": "ATP-dependent Clp protease proteolytic subunit",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 456676,
+"chrstop": 457299,
+"exoncount": ""
+}
+],
+"name": "clpP",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945097": {
+"description": "adenylate kinase",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 497174,
+"chrstop": 497818,
+"exoncount": ""
+}
+],
+"name": "adk",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945108": {
+"description": "multidrug efflux pump RND permease AcrB",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 484402,
+"chrstop": 481253,
+"exoncount": ""
+}
+],
+"name": "acrB",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945554": {
+"description": "outer membrane porin F",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 986981,
+"chrstop": 985893,
+"exoncount": ""
+}
+],
+"name": "ompF",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945641": {
+"description": "ribonuclease E",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 1144366,
+"chrstop": 1141181,
+"exoncount": ""
+}
+],
+"name": "rne",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945741": {
+"description": "Z-ring positioning protein MinD",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 1225360,
+"chrstop": 1224548,
+"exoncount": ""
+}
+],
+"name": "minD",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945829": {
+"description": "DNA-binding transcriptional dual regulator H-NS",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 1292921,
+"chrstop": 1292508,
+"exoncount": ""
+}
+],
+"name": "hns",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"945908": {
+"description": "DNA-binding transcriptional dual regulator FNR",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 1399525,
+"chrstop": 1398773,
+"exoncount": ""
+}
+],
+"name": "fnr",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"946393": {
+"description": "chemotaxis protein CheY",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 1967436,
+"chrstop": 1967047,
+"exoncount": ""
+}
+],
+"name": "cheY",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"946879": {
+"description": "PTS enzyme I",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 2534065,
+"chrstop": 2535792,
+"exoncount": ""
+}
+],
+"name": "ptsI",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"946886": {
+"description": "phosphocarrier protein HPr",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 2533763,
+"chrstop": 2534020,
+"exoncount": ""
+}
+],
+"name": "ptsH",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"946955": {
+"description": "ribonuclease HI",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 236001,
+"chrstop": 235534,
+"exoncount": ""
+}
+],
+"name": "rnhA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947170": {
+"description": "DNA recombination/repair protein RecA",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 2823768,
+"chrstop": 2822707,
+"exoncount": ""
+}
+],
+"name": "recA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947206": {
+"description": "DNA mismatch repair protein MutS",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 2857092,
+"chrstop": 2859653,
+"exoncount": ""
+}
+],
+"name": "mutS",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947521": {
+"description": "outer membrane channel TolC",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3178114,
+"chrstop": 3179595,
+"exoncount": ""
+}
+],
+"name": "tolC",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947567": {
+"description": "RNA polymerase sigma factor RpoD",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3213046,
+"chrstop": 3214887,
+"exoncount": ""
+}
+],
+"name": "rpoD",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947634": {
+"description": "ncRNA",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3270591,
+"chrstop": 3270215,
+"exoncount": ""
+}
+],
+"name": "rnpB",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947672": {
+"description": "polynucleotide phosphorylase",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3311167,
+"chrstop": 3309032,
+"exoncount": ""
+}
+],
+"name": "pnp",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947679": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase A",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 1862770,
+"chrstop": 1863765,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947684": {
+"description": "translation initiation factor IF-2beta'",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3316013,
+"chrstop": 3313341,
+"exoncount": ""
+}
+],
+"name": "infB",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947697": {
+"description": "DNA-binding transcriptional dual regulator Fis",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3411270,
+"chrstop": 3411566,
+"exoncount": ""
+}
+],
+"name": "fis",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947777": {
+"description": "16S ribosomal RNA",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3428761,
+"chrstop": 3427220,
+"exoncount": ""
+}
+],
+"name": "rrsD",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947787": {
+"description": "large conductance mechanosensitive channel",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3438023,
+"chrstop": 3438433,
+"exoncount": ""
+}
+],
+"name": "mscL",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947799": {
+"description": "Sec translocon subunit SecY",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3444096,
+"chrstop": 3442765,
+"exoncount": ""
+}
+],
+"name": "secY",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"947838": {
+"description": "translation elongation factor Tu 1",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3471328,
+"chrstop": 3470144,
+"exoncount": ""
+}
+],
+"name": "tufA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948211": {
+"description": "DNA gyrase subunit B",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3880118,
+"chrstop": 3877704,
+"exoncount": ""
+}
+],
+"name": "gyrB",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948215": {
+"description": "RNase P protein component",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3884492,
+"chrstop": 3884851,
+"exoncount": ""
+}
+],
+"name": "rnpA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948217": {
+"description": "chromosomal replication initiator protein DnaA",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3883728,
+"chrstop": 3882325,
+"exoncount": ""
+}
+],
+"name": "dnaA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948297": {
+"description": "transcription termination factor Rho",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 3966416,
+"chrstop": 3967675,
+"exoncount": ""
+}
+],
+"name": "rho",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948356": {
+"description": "DNA polymerase I",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 4046965,
+"chrstop": 4049751,
+"exoncount": ""
+}
+],
+"name": "polA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948370": {
+"description": "glutamine synthetase",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 4058033,
+"chrstop": 4056624,
+"exoncount": ""
+}
+],
+"name": "glnA",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948442": {
+"description": "multidrug/betaine/choline efflux transporter EmrE",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 568314,
+"chrstop": 568646,
+"exoncount": ""
+}
+],
+"name": "emrE",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948466": {
+"description": "16S ribosomal RNA",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 4166658,
+"chrstop": 4168199,
+"exoncount": ""
+}
+],
+"name": "rrsB",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948473": {
+"description": "23S ribosomal RNA",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 4168640,
+"chrstop": 4171543,
+"exoncount": ""
+}
+],
+"name": "rrlB",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948482": {
+"description": "translation elongation factor Tu 2",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 4175943,
+"chrstop": 4177127,
+"exoncount": ""
+}
+],
+"name": "tufB",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948488": {
+"description": "RNA polymerase subunit beta",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 4181244,
+"chrstop": 4185272,
+"exoncount": ""
+}
+],
+"name": "rpoB",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948538": {
+"description": "maltose ABC transporter periplasmic binding protein",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 4246418,
+"chrstop": 4245228,
+"exoncount": ""
+}
+],
+"name": "malE",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948570": {
+"description": "ssDNA-binding protein",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 4274124,
+"chrstop": 4274660,
+"exoncount": ""
+}
+],
+"name": "ssb",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948665": {
+"description": "chaperonin GroEL",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 4371024,
+"chrstop": 4372670,
+"exoncount": ""
+}
+],
+"name": "groL",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"948689": {
+"description": "RNA-binding protein Hfq",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 4400287,
+"chrstop": 4400595,
+"exoncount": ""
+}
+],
+"name": "hfq",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"949083": {
+"description": "lactose permease",
+"genomicinfo": [
+{
+"chraccver": "NC_000913.3",
+"chrloc": "",
+"chrstart": 363178,
+"chrstop": 361925,
+"exoncount": ""
+}
+],
+"name": "lacY",
+"species": "Escherichia coli str. K-12 substr. MG1655",
+"taxid": 511145
+},
+"9733622": {
+"description": "glyceraldehyde-3-phosphate dehydrogenase",
+"genomicinfo": [
+{
+"chraccver": "NC_014500.1",
+"chrloc": "",
+"chrstart": 2316093,
+"chrstop": 2315098,
+"exoncount": ""
+}
+],
+"name": "gapA",
+"species": "Dickeya dadantii 3937",
+"taxid": 198628
+}
+}

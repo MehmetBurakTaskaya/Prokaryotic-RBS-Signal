@@ -1,0 +1,2072 @@
+{
+"1183186": {
+"accession": "NC_004578.1",
+"far_end": 1711904,
+"start_codon_coord": 1708383,
+"strand": "plus"
+},
+"1189969": {
+"accession": "NC_004603.1",
+"far_end": 2577507,
+"start_codon_coord": 2580224,
+"strand": "minus"
+},
+"1190074": {
+"accession": "NC_004603.1",
+"far_end": 2693308,
+"start_codon_coord": 2694351,
+"strand": "minus"
+},
+"1190497": {
+"accession": "NC_004603.1",
+"far_end": 3112892,
+"start_codon_coord": 3116920,
+"strand": "minus"
+},
+"12243146": {
+"accession": "NC_017287.1",
+"far_end": 797482,
+"start_codon_coord": 801240,
+"strand": "minus"
+},
+"1255362": {
+"accession": "NC_003197.2",
+"far_end": 4038867,
+"start_codon_coord": 4041292,
+"strand": "minus"
+},
+"1255679": {
+"accession": "NC_003197.2",
+"far_end": 4369948,
+"start_codon_coord": 4365910,
+"strand": "plus"
+},
+"2739175": {
+"accession": "NC_002967.9",
+"far_end": 2839312,
+"start_codon_coord": 2842761,
+"strand": "minus"
+},
+"2740919": {
+"accession": "NC_002967.9",
+"far_end": 896224,
+"start_codon_coord": 894980,
+"strand": "plus"
+},
+"29742195": {
+"accession": "NZ_CP006694.1",
+"far_end": 2954432,
+"start_codon_coord": 2958112,
+"strand": "minus"
+},
+"29760320": {
+"accession": "NC_010528.1",
+"far_end": 6794,
+"start_codon_coord": 4269,
+"strand": "plus"
+},
+"29762084": {
+"accession": "NC_010528.1",
+"far_end": 844584,
+"start_codon_coord": 841072,
+"strand": "plus"
+},
+"29802116": {
+"accession": "NC_015975.1",
+"far_end": 842125,
+"start_codon_coord": 841037,
+"strand": "plus"
+},
+"29803412": {
+"accession": "NC_015975.1",
+"far_end": 6737,
+"start_codon_coord": 4779,
+"strand": "plus"
+},
+"31480339": {
+"accession": "NC_009379.1",
+"far_end": 5348,
+"start_codon_coord": 2850,
+"strand": "plus"
+},
+"31480963": {
+"accession": "NC_009379.1",
+"far_end": 596537,
+"start_codon_coord": 592923,
+"strand": "plus"
+},
+"3168456": {
+"accession": "NC_006461.1",
+"far_end": 662360,
+"start_codon_coord": 664075,
+"strand": "minus"
+},
+"3168508": {
+"accession": "NC_006461.1",
+"far_end": 1701657,
+"start_codon_coord": 1702679,
+"strand": "minus"
+},
+"32488579": {
+"accession": "NC_013891.1",
+"far_end": 1526040,
+"start_codon_coord": 1529366,
+"strand": "minus"
+},
+"32489605": {
+"accession": "NC_013891.1",
+"far_end": 1335771,
+"start_codon_coord": 1334725,
+"strand": "plus"
+},
+"32803375": {
+"accession": "NC_008027.1",
+"far_end": 6765,
+"start_codon_coord": 4345,
+"strand": "plus"
+},
+"32807142": {
+"accession": "NC_008027.1",
+"far_end": 4420300,
+"start_codon_coord": 4421367,
+"strand": "minus"
+},
+"32807212": {
+"accession": "NC_008027.1",
+"far_end": 4485248,
+"start_codon_coord": 4488772,
+"strand": "minus"
+},
+"33081794": {
+"accession": "NZ_AHBF01000155.1",
+"far_end": 23774,
+"start_codon_coord": 22638,
+"strand": "plus"
+},
+"33082398": {
+"accession": "NZ_AHBF01000131.1",
+"far_end": 6834,
+"start_codon_coord": 10373,
+"strand": "minus"
+},
+"33088646": {
+"accession": "NZ_AHBF01000028.1",
+"far_end": 32005,
+"start_codon_coord": 35466,
+"strand": "minus"
+},
+"33940920": {
+"accession": "NZ_CP006664.1",
+"far_end": 3512401,
+"start_codon_coord": 3513396,
+"strand": "minus"
+},
+"36133659": {
+"accession": "NC_014810.2",
+"far_end": 884848,
+"start_codon_coord": 885861,
+"strand": "minus"
+},
+"36134659": {
+"accession": "NC_014810.2",
+"far_end": 1343296,
+"start_codon_coord": 1345596,
+"strand": "minus"
+},
+"36134929": {
+"accession": "NC_014810.2",
+"far_end": 974988,
+"start_codon_coord": 971416,
+"strand": "plus"
+},
+"3788897": {
+"accession": "NC_007618.1",
+"far_end": 1195422,
+"start_codon_coord": 1196507,
+"strand": "minus"
+},
+"3920377": {
+"accession": "NC_007795.1",
+"far_end": 525710,
+"start_codon_coord": 522159,
+"strand": "plus"
+},
+"41359476": {
+"accession": "NC_008095.1",
+"far_end": 2401931,
+"start_codon_coord": 2398713,
+"strand": "plus"
+},
+"41368843": {
+"accession": "NC_007614.1",
+"far_end": 5588,
+"start_codon_coord": 3156,
+"strand": "plus"
+},
+"41368859": {
+"accession": "NC_007614.1",
+"far_end": 19547,
+"start_codon_coord": 18528,
+"strand": "plus"
+},
+"41371439": {
+"accession": "NC_007614.1",
+"far_end": 3138265,
+"start_codon_coord": 3134741,
+"strand": "plus"
+},
+"42290464": {
+"accession": "NZ_LGUE01000001.1",
+"far_end": 159264,
+"start_codon_coord": 155926,
+"strand": "plus"
+},
+"45124609": {
+"accession": "NC_009505.1",
+"far_end": 1216108,
+"start_codon_coord": 1220241,
+"strand": "minus"
+},
+"45125408": {
+"accession": "NC_009505.1",
+"far_end": 2092733,
+"start_codon_coord": 2089854,
+"strand": "plus"
+},
+"45161601": {
+"accession": "NC_006156.1",
+"far_end": 849028,
+"start_codon_coord": 846377,
+"strand": "plus"
+},
+"45425530": {
+"accession": "NC_015848.1",
+"far_end": 1783533,
+"start_codon_coord": 1779979,
+"strand": "plus"
+},
+"45426826": {
+"accession": "NC_015848.1",
+"far_end": 3203804,
+"start_codon_coord": 3206506,
+"strand": "minus"
+},
+"45565810": {
+"accession": "NZ_CP009787.1",
+"far_end": 505122,
+"start_codon_coord": 506117,
+"strand": "minus"
+},
+"45572454": {
+"accession": "NZ_CP009781.1",
+"far_end": 3683714,
+"start_codon_coord": 3682647,
+"strand": "plus"
+},
+"45666378": {
+"accession": "NZ_CP012266.1",
+"far_end": 1819981,
+"start_codon_coord": 1820976,
+"strand": "minus"
+},
+"45795373": {
+"accession": "NZ_CP017184.1",
+"far_end": 1810721,
+"start_codon_coord": 1811716,
+"strand": "minus"
+},
+"45814901": {
+"accession": "NZ_CP017279.1",
+"far_end": 1079014,
+"start_codon_coord": 1080009,
+"strand": "minus"
+},
+"48973268": {
+"accession": "NZ_CP029451.1",
+"far_end": 1895032,
+"start_codon_coord": 1896117,
+"strand": "minus"
+},
+"55559123": {
+"accession": "NZ_CP017433.1",
+"far_end": 1174998,
+"start_codon_coord": 1171945,
+"strand": "plus"
+},
+"56075094": {
+"accession": "NZ_CP012400.2",
+"far_end": 6598957,
+"start_codon_coord": 6601380,
+"strand": "minus"
+},
+"56268749": {
+"accession": "NZ_CP018321.1",
+"far_end": 4172954,
+"start_codon_coord": 4176982,
+"strand": "minus"
+},
+"56314043": {
+"accession": "NZ_CP038034.1",
+"far_end": 4695577,
+"start_codon_coord": 4698627,
+"strand": "minus"
+},
+"56440451": {
+"accession": "NC_014330.1",
+"far_end": 2080641,
+"start_codon_coord": 2079451,
+"strand": "plus"
+},
+"56527935": {
+"accession": "NZ_CP008781.1",
+"far_end": 2009602,
+"start_codon_coord": 2005496,
+"strand": "plus"
+},
+"56618782": {
+"accession": "NZ_CP021395.1",
+"far_end": 272751,
+"start_codon_coord": 275834,
+"strand": "minus"
+},
+"56730929": {
+"accession": "NZ_CP027107.1",
+"far_end": 1590401,
+"start_codon_coord": 1589406,
+"strand": "plus"
+},
+"57204032": {
+"accession": "NC_018406.1",
+"far_end": 959802,
+"start_codon_coord": 961748,
+"strand": "minus"
+},
+"57207089": {
+"accession": "NZ_CP009125.1",
+"far_end": 262504,
+"start_codon_coord": 258476,
+"strand": "plus"
+},
+"57207441": {
+"accession": "NZ_CP009125.1",
+"far_end": 663901,
+"start_codon_coord": 661199,
+"strand": "plus"
+},
+"57244339": {
+"accession": "NZ_CP047495.1",
+"far_end": 3897742,
+"start_codon_coord": 3898737,
+"strand": "minus"
+},
+"57268046": {
+"accession": "NC_017554.1",
+"far_end": 2155309,
+"start_codon_coord": 2156307,
+"strand": "minus"
+},
+"57290180": {
+"accession": "NZ_CP010650.1",
+"far_end": 3517006,
+"start_codon_coord": 3519489,
+"strand": "minus"
+},
+"57451903": {
+"accession": "NZ_AP017600.1",
+"far_end": 190211,
+"start_codon_coord": 186090,
+"strand": "plus"
+},
+"57664816": {
+"accession": "NC_015567.1",
+"far_end": 6290,
+"start_codon_coord": 3876,
+"strand": "plus"
+},
+"57665054": {
+"accession": "NC_015567.1",
+"far_end": 272395,
+"start_codon_coord": 268367,
+"strand": "plus"
+},
+"57665251": {
+"accession": "NC_015567.1",
+"far_end": 478745,
+"start_codon_coord": 476058,
+"strand": "plus"
+},
+"57667527": {
+"accession": "NC_015567.1",
+"far_end": 2959923,
+"start_codon_coord": 2958928,
+"strand": "plus"
+},
+"57668706": {
+"accession": "NC_015567.1",
+"far_end": 4232621,
+"start_codon_coord": 4236109,
+"strand": "minus"
+},
+"57907127": {
+"accession": "NZ_KN150731.1",
+"far_end": 543142,
+"start_codon_coord": 542147,
+"strand": "plus"
+},
+"57969423": {
+"accession": "NZ_VWSY01000001.1",
+"far_end": 2711397,
+"start_codon_coord": 2708041,
+"strand": "plus"
+},
+"57976511": {
+"accession": "NC_017168.1",
+"far_end": 3335082,
+"start_codon_coord": 3334087,
+"strand": "plus"
+},
+"58533322": {
+"accession": "NZ_BLJF01000002.1",
+"far_end": 377779,
+"start_codon_coord": 373706,
+"strand": "plus"
+},
+"58724539": {
+"accession": "NZ_CP047242.1",
+"far_end": 3595146,
+"start_codon_coord": 3598262,
+"strand": "minus"
+},
+"60201048": {
+"accession": "NC_008817.1",
+"far_end": 1605026,
+"start_codon_coord": 1606993,
+"strand": "minus"
+},
+"60201509": {
+"accession": "NC_008817.1",
+"far_end": 1533109,
+"start_codon_coord": 1531997,
+"strand": "plus"
+},
+"60778841": {
+"accession": "NZ_CP023706.1",
+"far_end": 217730,
+"start_codon_coord": 216735,
+"strand": "plus"
+},
+"60899526": {
+"accession": "NZ_CP033744.1",
+"far_end": 4756681,
+"start_codon_coord": 4757676,
+"strand": "minus"
+},
+"60924583": {
+"accession": "NZ_CP040530.1",
+"far_end": 1689154,
+"start_codon_coord": 1686032,
+"strand": "plus"
+},
+"61036693": {
+"accession": "NC_018631.1",
+"far_end": 6415,
+"start_codon_coord": 4406,
+"strand": "plus"
+},
+"61150141": {
+"accession": "NZ_AP017900.1",
+"far_end": 5727739,
+"start_codon_coord": 5730861,
+"strand": "minus"
+},
+"61266543": {
+"accession": "NZ_BBIX01000006.1",
+"far_end": 521622,
+"start_codon_coord": 518143,
+"strand": "plus"
+},
+"61359089": {
+"accession": "NZ_AHCD03000036.1",
+"far_end": 33937,
+"start_codon_coord": 36360,
+"strand": "minus"
+},
+"61433389": {
+"accession": "NZ_LR027880.1",
+"far_end": 2310917,
+"start_codon_coord": 2313877,
+"strand": "minus"
+},
+"61510169": {
+"accession": "NC_016818.1",
+"far_end": 6516,
+"start_codon_coord": 4102,
+"strand": "plus"
+},
+"61510847": {
+"accession": "NC_016818.1",
+"far_end": 768791,
+"start_codon_coord": 767727,
+"strand": "plus"
+},
+"61511053": {
+"accession": "NC_016818.1",
+"far_end": 987721,
+"start_codon_coord": 984239,
+"strand": "plus"
+},
+"61512246": {
+"accession": "NC_016818.1",
+"far_end": 2308451,
+"start_codon_coord": 2309449,
+"strand": "minus"
+},
+"61766063": {
+"accession": "NZ_CP065640.1",
+"far_end": 4206283,
+"start_codon_coord": 4205288,
+"strand": "plus"
+},
+"61858825": {
+"accession": "NZ_CP022464.2",
+"far_end": 2342605,
+"start_codon_coord": 2339207,
+"strand": "plus"
+},
+"6215550": {
+"accession": "NC_010572.1",
+"far_end": 3370884,
+"start_codon_coord": 3374369,
+"strand": "minus"
+},
+"64070621": {
+"accession": "NZ_CP058354.1",
+"far_end": 5609895,
+"start_codon_coord": 5614013,
+"strand": "minus"
+},
+"64077348": {
+"accession": "NZ_JAFIMT010000001.1",
+"far_end": 1569659,
+"start_codon_coord": 1566462,
+"strand": "plus"
+},
+"64149402": {
+"accession": "NZ_NKAQ01000017.1",
+"far_end": 34503,
+"start_codon_coord": 38066,
+"strand": "minus"
+},
+"64207279": {
+"accession": "NZ_CP048784.1",
+"far_end": 2945571,
+"start_codon_coord": 2944576,
+"strand": "plus"
+},
+"64295825": {
+"accession": "NZ_CP065838.1",
+"far_end": 3058134,
+"start_codon_coord": 3057139,
+"strand": "plus"
+},
+"64307962": {
+"accession": "NZ_CP071320.1",
+"far_end": 2200367,
+"start_codon_coord": 2201362,
+"strand": "minus"
+},
+"64337816": {
+"accession": "NZ_LR607336.1",
+"far_end": 3547086,
+"start_codon_coord": 3546091,
+"strand": "plus"
+},
+"66260137": {
+"accession": "NC_012751.1",
+"far_end": 213068,
+"start_codon_coord": 216550,
+"strand": "minus"
+},
+"66279935": {
+"accession": "NC_018507.1",
+"far_end": 89968,
+"start_codon_coord": 85901,
+"strand": "plus"
+},
+"66285617": {
+"accession": "NZ_CP019958.1",
+"far_end": 17915,
+"start_codon_coord": 22075,
+"strand": "minus"
+},
+"66286011": {
+"accession": "NZ_CP019958.1",
+"far_end": 469957,
+"start_codon_coord": 467303,
+"strand": "plus"
+},
+"66295145": {
+"accession": "NC_007205.1",
+"far_end": 626972,
+"start_codon_coord": 625821,
+"strand": "plus"
+},
+"66295399": {
+"accession": "NC_007205.1",
+"far_end": 873153,
+"start_codon_coord": 869737,
+"strand": "plus"
+},
+"66320455": {
+"accession": "NZ_CP009679.1",
+"far_end": 120771,
+"start_codon_coord": 117190,
+"strand": "plus"
+},
+"66321948": {
+"accession": "NZ_CP009679.1",
+"far_end": 1663472,
+"start_codon_coord": 1661325,
+"strand": "plus"
+},
+"66361724": {
+"accession": "NZ_CP009108.1",
+"far_end": 1094265,
+"start_codon_coord": 1090684,
+"strand": "plus"
+},
+"66363163": {
+"accession": "NZ_CP009108.1",
+"far_end": 2551048,
+"start_codon_coord": 2548928,
+"strand": "plus"
+},
+"66398729": {
+"accession": "NZ_CP043953.1",
+"far_end": 3666402,
+"start_codon_coord": 3670490,
+"strand": "minus"
+},
+"66455671": {
+"accession": "NZ_CP038996.1",
+"far_end": 2744851,
+"start_codon_coord": 2748468,
+"strand": "minus"
+},
+"66508288": {
+"accession": "NZ_CP070290.1",
+"far_end": 2054834,
+"start_codon_coord": 2055829,
+"strand": "minus"
+},
+"66514057": {
+"accession": "NZ_CP010026.1",
+"far_end": 20288,
+"start_codon_coord": 23266,
+"strand": "minus"
+},
+"66538662": {
+"accession": "NC_017761.1",
+"far_end": 185594,
+"start_codon_coord": 189259,
+"strand": "minus"
+},
+"66540493": {
+"accession": "NC_017761.1",
+"far_end": 2059284,
+"start_codon_coord": 2061602,
+"strand": "minus"
+},
+"66560355": {
+"accession": "NZ_AP022547.1",
+"far_end": 3506563,
+"start_codon_coord": 3505568,
+"strand": "plus"
+},
+"66603364": {
+"accession": "NZ_CP041925.1",
+"far_end": 2053330,
+"start_codon_coord": 2054325,
+"strand": "minus"
+},
+"66653346": {
+"accession": "NC_010793.1",
+"far_end": 1421442,
+"start_codon_coord": 1425146,
+"strand": "minus"
+},
+"66674334": {
+"accession": "NZ_CP055292.1",
+"far_end": 4034082,
+"start_codon_coord": 4035077,
+"strand": "minus"
+},
+"66714245": {
+"accession": "NZ_CP027798.1",
+"far_end": 1878120,
+"start_codon_coord": 1879115,
+"strand": "minus"
+},
+"66716729": {
+"accession": "NZ_CP027798.1",
+"far_end": 4476644,
+"start_codon_coord": 4480672,
+"strand": "minus"
+},
+"66753485": {
+"accession": "NZ_AP023069.1",
+"far_end": 1184126,
+"start_codon_coord": 1181295,
+"strand": "plus"
+},
+"66800495": {
+"accession": "NZ_CP027260.1",
+"far_end": 235576,
+"start_codon_coord": 231548,
+"strand": "plus"
+},
+"66802525": {
+"accession": "NZ_CP027260.1",
+"far_end": 2424172,
+"start_codon_coord": 2425167,
+"strand": "minus"
+},
+"66805952": {
+"accession": "NZ_CP020549.1",
+"far_end": 792963,
+"start_codon_coord": 791017,
+"strand": "plus"
+},
+"66807012": {
+"accession": "NZ_CP020549.1",
+"far_end": 1839714,
+"start_codon_coord": 1840880,
+"strand": "minus"
+},
+"66807024": {
+"accession": "NZ_CP020549.1",
+"far_end": 1855085,
+"start_codon_coord": 1858696,
+"strand": "minus"
+},
+"66818679": {
+"accession": "NZ_CP044221.1",
+"far_end": 1496422,
+"start_codon_coord": 1492859,
+"strand": "plus"
+},
+"66825694": {
+"accession": "NZ_CP077366.1",
+"far_end": 2397092,
+"start_codon_coord": 2398090,
+"strand": "minus"
+},
+"66841484": {
+"accession": "NZ_CP009712.1",
+"far_end": 442071,
+"start_codon_coord": 441076,
+"strand": "plus"
+},
+"66878222": {
+"accession": "NZ_CP071802.1",
+"far_end": 436225,
+"start_codon_coord": 433547,
+"strand": "plus"
+},
+"66880921": {
+"accession": "NZ_CP071802.1",
+"far_end": 3424613,
+"start_codon_coord": 3428641,
+"strand": "minus"
+},
+"66885141": {
+"accession": "NZ_CP012480.1",
+"far_end": 191288,
+"start_codon_coord": 187713,
+"strand": "plus"
+},
+"66885356": {
+"accession": "NZ_CP012480.1",
+"far_end": 398070,
+"start_codon_coord": 395563,
+"strand": "plus"
+},
+"66916076": {
+"accession": "NZ_CP053790.1",
+"far_end": 136778,
+"start_codon_coord": 133212,
+"strand": "plus"
+},
+"66920523": {
+"accession": "NZ_CP063051.1",
+"far_end": 2720800,
+"start_codon_coord": 2724828,
+"strand": "minus"
+},
+"66962305": {
+"accession": "NZ_CP013934.1",
+"far_end": 1110879,
+"start_codon_coord": 1108636,
+"strand": "plus"
+},
+"66966347": {
+"accession": "NZ_CP016321.1",
+"far_end": 3013543,
+"start_codon_coord": 3017571,
+"strand": "minus"
+},
+"67180247": {
+"accession": "NC_014541.1",
+"far_end": 6318,
+"start_codon_coord": 3901,
+"strand": "plus"
+},
+"67181097": {
+"accession": "NC_014541.1",
+"far_end": 939990,
+"start_codon_coord": 938950,
+"strand": "plus"
+},
+"67181213": {
+"accession": "NC_014541.1",
+"far_end": 1061290,
+"start_codon_coord": 1057793,
+"strand": "plus"
+},
+"67388408": {
+"accession": "NC_004551.1",
+"far_end": 715251,
+"start_codon_coord": 716564,
+"strand": "minus"
+},
+"67405798": {
+"accession": "NZ_HG999362.1",
+"far_end": 1197282,
+"start_codon_coord": 1193131,
+"strand": "plus"
+},
+"67448117": {
+"accession": "NC_011963.1",
+"far_end": 2791071,
+"start_codon_coord": 2788636,
+"strand": "plus"
+},
+"67449032": {
+"accession": "NC_011958.1",
+"far_end": 658015,
+"start_codon_coord": 661506,
+"strand": "minus"
+},
+"67525589": {
+"accession": "NZ_UFTC01000001.1",
+"far_end": 3834687,
+"start_codon_coord": 3838046,
+"strand": "minus"
+},
+"67744738": {
+"accession": "NZ_AP014630.1",
+"far_end": 2861789,
+"start_codon_coord": 2858217,
+"strand": "plus"
+},
+"6801296": {
+"accession": "NC_010554.1",
+"far_end": 1596941,
+"start_codon_coord": 1595946,
+"strand": "plus"
+},
+"69419007": {
+"accession": "NZ_LR134515.1",
+"far_end": 1995117,
+"start_codon_coord": 1991089,
+"strand": "plus"
+},
+"69432602": {
+"accession": "NZ_CP085930.1",
+"far_end": 241118,
+"start_codon_coord": 244093,
+"strand": "minus"
+},
+"69449609": {
+"accession": "NZ_CP075979.1",
+"far_end": 2187320,
+"start_codon_coord": 2189359,
+"strand": "minus"
+},
+"69450386": {
+"accession": "NZ_CP075979.1",
+"far_end": 2991260,
+"start_codon_coord": 2994964,
+"strand": "minus"
+},
+"69464454": {
+"accession": "NZ_CP066119.1",
+"far_end": 4388347,
+"start_codon_coord": 4392435,
+"strand": "minus"
+},
+"69467656": {
+"accession": "NZ_CP045198.1",
+"far_end": 2832282,
+"start_codon_coord": 2829562,
+"strand": "plus"
+},
+"69471434": {
+"accession": "NZ_CACSXJ020000001.1",
+"far_end": 253634,
+"start_codon_coord": 252639,
+"strand": "plus"
+},
+"69478967": {
+"accession": "NZ_CP072216.1",
+"far_end": 294190,
+"start_codon_coord": 295224,
+"strand": "minus"
+},
+"69486395": {
+"accession": "NZ_CP044101.1",
+"far_end": 2308235,
+"start_codon_coord": 2309230,
+"strand": "minus"
+},
+"69504587": {
+"accession": "NZ_CP082886.1",
+"far_end": 5095993,
+"start_codon_coord": 5092928,
+"strand": "plus"
+},
+"69518589": {
+"accession": "NZ_CP038663.1",
+"far_end": 2334704,
+"start_codon_coord": 2333613,
+"strand": "plus"
+},
+"69519653": {
+"accession": "NZ_PTXV01000001.1",
+"far_end": 156185,
+"start_codon_coord": 152850,
+"strand": "plus"
+},
+"69588208": {
+"accession": "NZ_CP081916.1",
+"far_end": 1382813,
+"start_codon_coord": 1379685,
+"strand": "plus"
+},
+"69610407": {
+"accession": "NZ_KI973153.1",
+"far_end": 2355362,
+"start_codon_coord": 2354367,
+"strand": "plus"
+},
+"69647484": {
+"accession": "NZ_MCXR02000001.1",
+"far_end": 7991,
+"start_codon_coord": 3963,
+"strand": "plus"
+},
+"69678680": {
+"accession": "NZ_LR699007.1",
+"far_end": 1846541,
+"start_codon_coord": 1847536,
+"strand": "minus"
+},
+"69680375": {
+"accession": "NZ_LR699007.1",
+"far_end": 3698270,
+"start_codon_coord": 3702298,
+"strand": "minus"
+},
+"69720601": {
+"accession": "NZ_CP043554.1",
+"far_end": 2299155,
+"start_codon_coord": 2301851,
+"strand": "minus"
+},
+"69720937": {
+"accession": "NZ_CP043554.1",
+"far_end": 2655050,
+"start_codon_coord": 2659075,
+"strand": "minus"
+},
+"69733259": {
+"accession": "NZ_CP045783.1",
+"far_end": 2400035,
+"start_codon_coord": 2402725,
+"strand": "minus"
+},
+"69735951": {
+"accession": "NZ_CP045783.1",
+"far_end": 5263762,
+"start_codon_coord": 5264757,
+"strand": "minus"
+},
+"69792545": {
+"accession": "NZ_CP033844.1",
+"far_end": 156429,
+"start_codon_coord": 157424,
+"strand": "minus"
+},
+"69839813": {
+"accession": "NZ_AP025240.1",
+"far_end": 1863065,
+"start_codon_coord": 1860054,
+"strand": "plus"
+},
+"69873814": {
+"accession": "NZ_CP086102.1",
+"far_end": 2069134,
+"start_codon_coord": 2072259,
+"strand": "minus"
+},
+"69900076": {
+"accession": "NZ_LS483338.1",
+"far_end": 97599,
+"start_codon_coord": 94033,
+"strand": "plus"
+},
+"69900430": {
+"accession": "NZ_LS483338.1",
+"far_end": 453623,
+"start_codon_coord": 450762,
+"strand": "plus"
+},
+"70046608": {
+"accession": "NZ_CABKUE010000009.1",
+"far_end": 1998122,
+"start_codon_coord": 2001133,
+"strand": "minus"
+},
+"70081700": {
+"accession": "NZ_AP022254.1",
+"far_end": 279839,
+"start_codon_coord": 275811,
+"strand": "plus"
+},
+"7036751": {
+"accession": "NC_011567.1",
+"far_end": 532594,
+"start_codon_coord": 529373,
+"strand": "plus"
+},
+"72405786": {
+"accession": "NZ_CP093334.1",
+"far_end": 817161,
+"start_codon_coord": 816166,
+"strand": "plus"
+},
+"72418364": {
+"accession": "NZ_CP091088.1",
+"far_end": 489553,
+"start_codon_coord": 485480,
+"strand": "plus"
+},
+"72424985": {
+"accession": "NZ_CP088980.1",
+"far_end": 6501,
+"start_codon_coord": 4069,
+"strand": "plus"
+},
+"72427330": {
+"accession": "NZ_CP088980.1",
+"far_end": 2516293,
+"start_codon_coord": 2517330,
+"strand": "minus"
+},
+"72520945": {
+"accession": "NZ_CP016378.1",
+"far_end": 1686177,
+"start_codon_coord": 1690001,
+"strand": "minus"
+},
+"72534163": {
+"accession": "NZ_CP077392.1",
+"far_end": 3927847,
+"start_codon_coord": 3926852,
+"strand": "plus"
+},
+"72831645": {
+"accession": "NZ_CP027986.1",
+"far_end": 1875524,
+"start_codon_coord": 1876519,
+"strand": "minus"
+},
+"72988622": {
+"accession": "NC_012988.1",
+"far_end": 1394636,
+"start_codon_coord": 1391115,
+"strand": "plus"
+},
+"73000717": {
+"accession": "NZ_SGWZ01000002.1",
+"far_end": 15617,
+"start_codon_coord": 12555,
+"strand": "plus"
+},
+"73799002": {
+"accession": "NZ_PQSZ01000002.1",
+"far_end": 923705,
+"start_codon_coord": 922710,
+"strand": "plus"
+},
+"7398100": {
+"accession": "NC_012026.1",
+"far_end": 584759,
+"start_codon_coord": 587140,
+"strand": "minus"
+},
+"7398780": {
+"accession": "NC_012026.1",
+"far_end": 69389,
+"start_codon_coord": 68316,
+"strand": "plus"
+},
+"7410472": {
+"accession": "NC_012039.1",
+"far_end": 850497,
+"start_codon_coord": 854090,
+"strand": "minus"
+},
+"74898266": {
+"accession": "NZ_BCSW01000008.1",
+"far_end": 29727,
+"start_codon_coord": 27610,
+"strand": "plus"
+},
+"75057662": {
+"accession": "NZ_CP083638.1",
+"far_end": 1550845,
+"start_codon_coord": 1549850,
+"strand": "plus"
+},
+"75083262": {
+"accession": "NZ_CP101135.1",
+"far_end": 6099,
+"start_codon_coord": 4177,
+"strand": "plus"
+},
+"75145722": {
+"accession": "NZ_JAMQCM010000001.1",
+"far_end": 976977,
+"start_codon_coord": 981005,
+"strand": "minus"
+},
+"75161927": {
+"accession": "NZ_JAJFOJ010000001.1",
+"far_end": 1502037,
+"start_codon_coord": 1503959,
+"strand": "minus"
+},
+"75171846": {
+"accession": "NZ_CP055055.1",
+"far_end": 2645824,
+"start_codon_coord": 2644829,
+"strand": "plus"
+},
+"75263915": {
+"accession": "NZ_CP009607.1",
+"far_end": 278442,
+"start_codon_coord": 280853,
+"strand": "minus"
+},
+"75264019": {
+"accession": "NZ_CP009607.1",
+"far_end": 402344,
+"start_codon_coord": 405823,
+"strand": "minus"
+},
+"75264380": {
+"accession": "NZ_CP009607.1",
+"far_end": 771125,
+"start_codon_coord": 772204,
+"strand": "minus"
+},
+"76197256": {
+"accession": "NZ_CDMK01000002.1",
+"far_end": 216748,
+"start_codon_coord": 214445,
+"strand": "plus"
+},
+"76401216": {
+"accession": "NC_007604.1",
+"far_end": 2572948,
+"start_codon_coord": 2571011,
+"strand": "plus"
+},
+"76428374": {
+"accession": "NZ_AJVF01000041.1",
+"far_end": 144184,
+"start_codon_coord": 140846,
+"strand": "plus"
+},
+"76458761": {
+"accession": "NC_008786.1",
+"far_end": 5926,
+"start_codon_coord": 3320,
+"strand": "plus"
+},
+"76462789": {
+"accession": "NC_008786.1",
+"far_end": 4958628,
+"start_codon_coord": 4962188,
+"strand": "minus"
+},
+"76624519": {
+"accession": "NZ_CP013019.1",
+"far_end": 6455,
+"start_codon_coord": 4545,
+"strand": "plus"
+},
+"76980660": {
+"accession": "NZ_CP051464.1",
+"far_end": 6580,
+"start_codon_coord": 4664,
+"strand": "plus"
+},
+"77190754": {
+"accession": "NZ_PUXG01000019.1",
+"far_end": 8225,
+"start_codon_coord": 10483,
+"strand": "minus"
+},
+"77195802": {
+"accession": "NZ_CAJNBA010000002.1",
+"far_end": 1631575,
+"start_codon_coord": 1634535,
+"strand": "minus"
+},
+"77235269": {
+"accession": "NZ_CCDN010000001.1",
+"far_end": 526998,
+"start_codon_coord": 523648,
+"strand": "plus"
+},
+"77253214": {
+"accession": "NC_011184.1",
+"far_end": 2203293,
+"start_codon_coord": 2206772,
+"strand": "minus"
+},
+"77298711": {
+"accession": "NZ_LXZX01000005.1",
+"far_end": 1647646,
+"start_codon_coord": 1649598,
+"strand": "minus"
+},
+"77314568": {
+"accession": "NZ_CP102089.1",
+"far_end": 2277651,
+"start_codon_coord": 2281202,
+"strand": "minus"
+},
+"77329207": {
+"accession": "NZ_CP107102.1",
+"far_end": 3394876,
+"start_codon_coord": 3395871,
+"strand": "minus"
+},
+"77457674": {
+"accession": "NZ_LR699011.1",
+"far_end": 6087,
+"start_codon_coord": 4165,
+"strand": "plus"
+},
+"77849600": {
+"accession": "NZ_JH815205.1",
+"far_end": 684909,
+"start_codon_coord": 681028,
+"strand": "plus"
+},
+"77849711": {
+"accession": "NZ_JH815206.1",
+"far_end": 77732,
+"start_codon_coord": 79687,
+"strand": "minus"
+},
+"78082102": {
+"accession": "NZ_GL892006.1",
+"far_end": 46424,
+"start_codon_coord": 50173,
+"strand": "minus"
+},
+"78082468": {
+"accession": "NZ_GL892006.1",
+"far_end": 500158,
+"start_codon_coord": 499136,
+"strand": "plus"
+},
+"78083417": {
+"accession": "NZ_GL892009.1",
+"far_end": 254363,
+"start_codon_coord": 256318,
+"strand": "minus"
+},
+"78085885": {
+"accession": "NZ_KE150238.1",
+"far_end": 2172224,
+"start_codon_coord": 2173321,
+"strand": "minus"
+},
+"78087348": {
+"accession": "NZ_KE150240.1",
+"far_end": 69615,
+"start_codon_coord": 66088,
+"strand": "plus"
+},
+"78090380": {
+"accession": "NC_012704.1",
+"far_end": 7943,
+"start_codon_coord": 5895,
+"strand": "plus"
+},
+"78148967": {
+"accession": "NC_017094.1",
+"far_end": 1207048,
+"start_codon_coord": 1210620,
+"strand": "minus"
+},
+"78175255": {
+"accession": "NZ_CP104398.1",
+"far_end": 1975248,
+"start_codon_coord": 1974172,
+"strand": "plus"
+},
+"78191394": {
+"accession": "NC_015510.1",
+"far_end": 1838275,
+"start_codon_coord": 1841811,
+"strand": "minus"
+},
+"78192342": {
+"accession": "NC_015510.1",
+"far_end": 3200257,
+"start_codon_coord": 3199196,
+"strand": "plus"
+},
+"78192571": {
+"accession": "NC_015510.1",
+"far_end": 3486138,
+"start_codon_coord": 3488105,
+"strand": "minus"
+},
+"78236742": {
+"accession": "NZ_CABKOD010000038.1",
+"far_end": 111641,
+"start_codon_coord": 112723,
+"strand": "minus"
+},
+"78236944": {
+"accession": "NZ_CABKOD010000039.1",
+"far_end": 128453,
+"start_codon_coord": 126054,
+"strand": "plus"
+},
+"78237499": {
+"accession": "NZ_CABKOD010000039.1",
+"far_end": 807409,
+"start_codon_coord": 810882,
+"strand": "minus"
+},
+"78241793": {
+"accession": "NC_017464.1",
+"far_end": 6494,
+"start_codon_coord": 4497,
+"strand": "plus"
+},
+"78242485": {
+"accession": "NC_017464.1",
+"far_end": 843879,
+"start_codon_coord": 840421,
+"strand": "plus"
+},
+"78243006": {
+"accession": "NC_017464.1",
+"far_end": 1532434,
+"start_codon_coord": 1531364,
+"strand": "plus"
+},
+"78277645": {
+"accession": "NZ_GG698602.1",
+"far_end": 905752,
+"start_codon_coord": 907701,
+"strand": "minus"
+},
+"78282414": {
+"accession": "NZ_LR134302.1",
+"far_end": 4313194,
+"start_codon_coord": 4310144,
+"strand": "plus"
+},
+"78306979": {
+"accession": "NZ_CP102293.1",
+"far_end": 1487710,
+"start_codon_coord": 1485722,
+"strand": "plus"
+},
+"78312480": {
+"accession": "NZ_HG422565.1",
+"far_end": 1373595,
+"start_codon_coord": 1372510,
+"strand": "plus"
+},
+"78314078": {
+"accession": "NZ_HG422565.1",
+"far_end": 3358334,
+"start_codon_coord": 3355158,
+"strand": "plus"
+},
+"78336491": {
+"accession": "NZ_JH379381.1",
+"far_end": 23282,
+"start_codon_coord": 19554,
+"strand": "plus"
+},
+"78338703": {
+"accession": "NZ_GL830944.1",
+"far_end": 3703,
+"start_codon_coord": 4776,
+"strand": "minus"
+},
+"78339246": {
+"accession": "NZ_GL830971.1",
+"far_end": 21392,
+"start_codon_coord": 23815,
+"strand": "minus"
+},
+"78348916": {
+"accession": "NC_014960.1",
+"far_end": 473583,
+"start_codon_coord": 471664,
+"strand": "plus"
+},
+"78366260": {
+"accession": "NZ_LR134375.1",
+"far_end": 7978,
+"start_codon_coord": 6077,
+"strand": "plus"
+},
+"78418855": {
+"accession": "NZ_GG665893.1",
+"far_end": 295621,
+"start_codon_coord": 296760,
+"strand": "minus"
+},
+"78419465": {
+"accession": "NZ_GG665896.1",
+"far_end": 39412,
+"start_codon_coord": 36011,
+"strand": "plus"
+},
+"78431609": {
+"accession": "NZ_AQFT02000001.1",
+"far_end": 538157,
+"start_codon_coord": 536970,
+"strand": "plus"
+},
+"78436259": {
+"accession": "NZ_AQFT02000001.1",
+"far_end": 4719830,
+"start_codon_coord": 4721752,
+"strand": "minus"
+},
+"78489822": {
+"accession": "NC_014734.1",
+"far_end": 248019,
+"start_codon_coord": 249041,
+"strand": "minus"
+},
+"78491236": {
+"accession": "NC_014734.1",
+"far_end": 2021404,
+"start_codon_coord": 2019440,
+"strand": "plus"
+},
+"78491339": {
+"accession": "NC_014734.1",
+"far_end": 2157541,
+"start_codon_coord": 2153744,
+"strand": "plus"
+},
+"78494737": {
+"accession": "NC_014833.1",
+"far_end": 2474503,
+"start_codon_coord": 2475699,
+"strand": "minus"
+},
+"78497882": {
+"accession": "NZ_AWGW01000017.1",
+"far_end": 100635,
+"start_codon_coord": 99616,
+"strand": "plus"
+},
+"78512119": {
+"accession": "NC_014363.1",
+"far_end": 785021,
+"start_codon_coord": 781113,
+"strand": "plus"
+},
+"78512380": {
+"accession": "NC_014363.1",
+"far_end": 1081098,
+"start_codon_coord": 1082192,
+"strand": "minus"
+},
+"78515823": {
+"accession": "NZ_CABKNT010000004.1",
+"far_end": 56220,
+"start_codon_coord": 58286,
+"strand": "minus"
+},
+"78529743": {
+"accession": "NZ_JH660659.1",
+"far_end": 13767,
+"start_codon_coord": 17492,
+"strand": "minus"
+},
+"78565253": {
+"accession": "NC_018178.1",
+"far_end": 253611,
+"start_codon_coord": 257390,
+"strand": "minus"
+},
+"78565321": {
+"accession": "NC_018178.1",
+"far_end": 329868,
+"start_codon_coord": 333329,
+"strand": "minus"
+},
+"78566024": {
+"accession": "NC_018178.1",
+"far_end": 1206896,
+"start_codon_coord": 1204905,
+"strand": "plus"
+},
+"78566663": {
+"accession": "NC_018178.1",
+"far_end": 2015050,
+"start_codon_coord": 2012366,
+"strand": "plus"
+},
+"78567344": {
+"accession": "NC_018178.1",
+"far_end": 2859375,
+"start_codon_coord": 2858326,
+"strand": "plus"
+},
+"78569000": {
+"accession": "NZ_GL538208.1",
+"far_end": 338923,
+"start_codon_coord": 337880,
+"strand": "plus"
+},
+"78583508": {
+"accession": "NZ_CABMOJ010000038.1",
+"far_end": 13719,
+"start_codon_coord": 17669,
+"strand": "minus"
+},
+"78584907": {
+"accession": "NZ_JAHXCT010000001.1",
+"far_end": 257803,
+"start_codon_coord": 258834,
+"strand": "minus"
+},
+"79053805": {
+"accession": "NZ_BMYH01000001.1",
+"far_end": 1029490,
+"start_codon_coord": 1030485,
+"strand": "minus"
+},
+"79230662": {
+"accession": "NZ_CP082965.1",
+"far_end": 193244,
+"start_codon_coord": 190158,
+"strand": "plus"
+},
+"79508658": {
+"accession": "NZ_VTUQ01000002.1",
+"far_end": 52481,
+"start_codon_coord": 51486,
+"strand": "plus"
+},
+"79801226": {
+"accession": "NC_013504.1",
+"far_end": 705015,
+"start_codon_coord": 702373,
+"strand": "plus"
+},
+"79801749": {
+"accession": "NC_013504.1",
+"far_end": 1289553,
+"start_codon_coord": 1290644,
+"strand": "minus"
+},
+"79812492": {
+"accession": "NZ_JAMDNK010000013.1",
+"far_end": 131049,
+"start_codon_coord": 129139,
+"strand": "plus"
+},
+"79843432": {
+"accession": "NZ_ADJN01000065.1",
+"far_end": 52643,
+"start_codon_coord": 51588,
+"strand": "plus"
+},
+"79873167": {
+"accession": "NZ_CP119546.1",
+"far_end": 2155084,
+"start_codon_coord": 2156079,
+"strand": "minus"
+},
+"79900806": {
+"accession": "NZ_CP070326.1",
+"far_end": 6889291,
+"start_codon_coord": 6886199,
+"strand": "plus"
+},
+"79937799": {
+"accession": "NC_009882.1",
+"far_end": 1074295,
+"start_codon_coord": 1073264,
+"strand": "plus"
+},
+"79939241": {
+"accession": "NZ_CP076516.1",
+"far_end": 1101202,
+"start_codon_coord": 1104021,
+"strand": "minus"
+},
+"79939802": {
+"accession": "NZ_CP076516.1",
+"far_end": 1685983,
+"start_codon_coord": 1690095,
+"strand": "minus"
+},
+"80024391": {
+"accession": "NZ_BOVP01000006.1",
+"far_end": 85435,
+"start_codon_coord": 87393,
+"strand": "minus"
+},
+"80814768": {
+"accession": "NC_013124.1",
+"far_end": 663140,
+"start_codon_coord": 662100,
+"strand": "plus"
+},
+"80815635": {
+"accession": "NC_013124.1",
+"far_end": 1731024,
+"start_codon_coord": 1727455,
+"strand": "plus"
+},
+"80986802": {
+"accession": "NZ_ANAG01000013.1",
+"far_end": 119851,
+"start_codon_coord": 120951,
+"strand": "minus"
+},
+"81473227": {
+"accession": "NZ_JABCQN010000001.1",
+"far_end": 204005,
+"start_codon_coord": 205039,
+"strand": "minus"
+},
+"881695": {
+"accession": "NC_002516.2",
+"far_end": 5327426,
+"start_codon_coord": 5329948,
+"strand": "minus"
+},
+"882829": {
+"accession": "NC_002516.2",
+"far_end": 3588436,
+"start_codon_coord": 3587432,
+"strand": "plus"
+},
+"887081": {
+"accession": "NC_000962.3",
+"far_end": 7266,
+"start_codon_coord": 5239,
+"strand": "plus"
+},
+"888164": {
+"accession": "NC_000962.3",
+"far_end": 763324,
+"start_codon_coord": 759806,
+"strand": "plus"
+},
+"888371": {
+"accession": "NC_000962.3",
+"far_end": 3049051,
+"start_codon_coord": 3051423,
+"strand": "minus"
+},
+"8914474": {
+"accession": "NC_013961.1",
+"far_end": 2039361,
+"start_codon_coord": 2038366,
+"strand": "plus"
+},
+"905692": {
+"accession": "NC_002163.1",
+"far_end": 1337346,
+"start_codon_coord": 1338344,
+"strand": "minus"
+},
+"928009": {
+"accession": "NC_003103.1",
+"far_end": 183294,
+"start_codon_coord": 179173,
+"strand": "plus"
+},
+"928363": {
+"accession": "NC_003103.1",
+"far_end": 1105663,
+"start_codon_coord": 1109208,
+"strand": "minus"
+},
+"936335": {
+"accession": "NC_000964.3",
+"far_end": 125499,
+"start_codon_coord": 121918,
+"strand": "plus"
+},
+"9382695": {
+"accession": "NC_014259.1",
+"far_end": 2440343,
+"start_codon_coord": 2436780,
+"strand": "plus"
+},
+"9384040": {
+"accession": "NC_014259.1",
+"far_end": 3836586,
+"start_codon_coord": 3840674,
+"strand": "minus"
+},
+"938627": {
+"accession": "NC_000964.3",
+"far_end": 3481697,
+"start_codon_coord": 3482704,
+"strand": "minus"
+},
+"939497": {
+"accession": "NC_000964.3",
+"far_end": 1765690,
+"start_codon_coord": 1764644,
+"strand": "plus"
+},
+"944750": {
+"accession": "NC_000913.3",
+"far_end": 14078,
+"start_codon_coord": 12162,
+"strand": "plus"
+},
+"944786": {
+"accession": "NC_000913.3",
+"far_end": 106455,
+"start_codon_coord": 105304,
+"strand": "plus"
+},
+"944790": {
+"accession": "NC_000913.3",
+"far_end": 50301,
+"start_codon_coord": 49822,
+"strand": "plus"
+},
+"944821": {
+"accession": "NC_000913.3",
+"far_end": 110983,
+"start_codon_coord": 108278,
+"strand": "plus"
+},
+"944877": {
+"accession": "NC_000913.3",
+"far_end": 208607,
+"start_codon_coord": 205125,
+"strand": "plus"
+},
+"944922": {
+"accession": "NC_000913.3",
+"far_end": 251952,
+"start_codon_coord": 250897,
+"strand": "plus"
+},
+"945006": {
+"accession": "NC_000913.3",
+"far_end": 363230,
+"start_codon_coord": 366304,
+"strand": "minus"
+},
+"945007": {
+"accession": "NC_000913.3",
+"far_end": 366427,
+"start_codon_coord": 367509,
+"strand": "minus"
+},
+"945041": {
+"accession": "NC_000913.3",
+"far_end": 403161,
+"start_codon_coord": 401746,
+"strand": "plus"
+},
+"945053": {
+"accession": "NC_000913.3",
+"far_end": 2755954,
+"start_codon_coord": 2755592,
+"strand": "plus"
+},
+"945082": {
+"accession": "NC_000913.3",
+"far_end": 457299,
+"start_codon_coord": 456676,
+"strand": "plus"
+},
+"945097": {
+"accession": "NC_000913.3",
+"far_end": 497818,
+"start_codon_coord": 497174,
+"strand": "plus"
+},
+"945108": {
+"accession": "NC_000913.3",
+"far_end": 481253,
+"start_codon_coord": 484402,
+"strand": "minus"
+},
+"945554": {
+"accession": "NC_000913.3",
+"far_end": 985893,
+"start_codon_coord": 986981,
+"strand": "minus"
+},
+"945641": {
+"accession": "NC_000913.3",
+"far_end": 1141181,
+"start_codon_coord": 1144366,
+"strand": "minus"
+},
+"945741": {
+"accession": "NC_000913.3",
+"far_end": 1224548,
+"start_codon_coord": 1225360,
+"strand": "minus"
+},
+"945829": {
+"accession": "NC_000913.3",
+"far_end": 1292508,
+"start_codon_coord": 1292921,
+"strand": "minus"
+},
+"945908": {
+"accession": "NC_000913.3",
+"far_end": 1398773,
+"start_codon_coord": 1399525,
+"strand": "minus"
+},
+"946393": {
+"accession": "NC_000913.3",
+"far_end": 1967047,
+"start_codon_coord": 1967436,
+"strand": "minus"
+},
+"946879": {
+"accession": "NC_000913.3",
+"far_end": 2535792,
+"start_codon_coord": 2534065,
+"strand": "plus"
+},
+"946886": {
+"accession": "NC_000913.3",
+"far_end": 2534020,
+"start_codon_coord": 2533763,
+"strand": "plus"
+},
+"946955": {
+"accession": "NC_000913.3",
+"far_end": 235534,
+"start_codon_coord": 236001,
+"strand": "minus"
+},
+"947170": {
+"accession": "NC_000913.3",
+"far_end": 2822707,
+"start_codon_coord": 2823768,
+"strand": "minus"
+},
+"947206": {
+"accession": "NC_000913.3",
+"far_end": 2859653,
+"start_codon_coord": 2857092,
+"strand": "plus"
+},
+"947521": {
+"accession": "NC_000913.3",
+"far_end": 3179595,
+"start_codon_coord": 3178114,
+"strand": "plus"
+},
+"947567": {
+"accession": "NC_000913.3",
+"far_end": 3214887,
+"start_codon_coord": 3213046,
+"strand": "plus"
+},
+"947634": {
+"accession": "NC_000913.3",
+"far_end": 3270215,
+"start_codon_coord": 3270591,
+"strand": "minus"
+},
+"947672": {
+"accession": "NC_000913.3",
+"far_end": 3309032,
+"start_codon_coord": 3311167,
+"strand": "minus"
+},
+"947679": {
+"accession": "NC_000913.3",
+"far_end": 1863765,
+"start_codon_coord": 1862770,
+"strand": "plus"
+},
+"947684": {
+"accession": "NC_000913.3",
+"far_end": 3313341,
+"start_codon_coord": 3316013,
+"strand": "minus"
+},
+"947697": {
+"accession": "NC_000913.3",
+"far_end": 3411566,
+"start_codon_coord": 3411270,
+"strand": "plus"
+},
+"947777": {
+"accession": "NC_000913.3",
+"far_end": 3427220,
+"start_codon_coord": 3428761,
+"strand": "minus"
+},
+"947787": {
+"accession": "NC_000913.3",
+"far_end": 3438433,
+"start_codon_coord": 3438023,
+"strand": "plus"
+},
+"947799": {
+"accession": "NC_000913.3",
+"far_end": 3442765,
+"start_codon_coord": 3444096,
+"strand": "minus"
+},
+"947838": {
+"accession": "NC_000913.3",
+"far_end": 3470144,
+"start_codon_coord": 3471328,
+"strand": "minus"
+},
+"948211": {
+"accession": "NC_000913.3",
+"far_end": 3877704,
+"start_codon_coord": 3880118,
+"strand": "minus"
+},
+"948215": {
+"accession": "NC_000913.3",
+"far_end": 3884851,
+"start_codon_coord": 3884492,
+"strand": "plus"
+},
+"948217": {
+"accession": "NC_000913.3",
+"far_end": 3882325,
+"start_codon_coord": 3883728,
+"strand": "minus"
+},
+"948297": {
+"accession": "NC_000913.3",
+"far_end": 3967675,
+"start_codon_coord": 3966416,
+"strand": "plus"
+},
+"948356": {
+"accession": "NC_000913.3",
+"far_end": 4049751,
+"start_codon_coord": 4046965,
+"strand": "plus"
+},
+"948370": {
+"accession": "NC_000913.3",
+"far_end": 4056624,
+"start_codon_coord": 4058033,
+"strand": "minus"
+},
+"948442": {
+"accession": "NC_000913.3",
+"far_end": 568646,
+"start_codon_coord": 568314,
+"strand": "plus"
+},
+"948466": {
+"accession": "NC_000913.3",
+"far_end": 4168199,
+"start_codon_coord": 4166658,
+"strand": "plus"
+},
+"948473": {
+"accession": "NC_000913.3",
+"far_end": 4171543,
+"start_codon_coord": 4168640,
+"strand": "plus"
+},
+"948482": {
+"accession": "NC_000913.3",
+"far_end": 4177127,
+"start_codon_coord": 4175943,
+"strand": "plus"
+},
+"948488": {
+"accession": "NC_000913.3",
+"far_end": 4185272,
+"start_codon_coord": 4181244,
+"strand": "plus"
+},
+"948538": {
+"accession": "NC_000913.3",
+"far_end": 4245228,
+"start_codon_coord": 4246418,
+"strand": "minus"
+},
+"948570": {
+"accession": "NC_000913.3",
+"far_end": 4274660,
+"start_codon_coord": 4274124,
+"strand": "plus"
+},
+"948665": {
+"accession": "NC_000913.3",
+"far_end": 4372670,
+"start_codon_coord": 4371024,
+"strand": "plus"
+},
+"948689": {
+"accession": "NC_000913.3",
+"far_end": 4400595,
+"start_codon_coord": 4400287,
+"strand": "plus"
+},
+"949083": {
+"accession": "NC_000913.3",
+"far_end": 361925,
+"start_codon_coord": 363178,
+"strand": "minus"
+},
+"9733622": {
+"accession": "NC_014500.1",
+"far_end": 2315098,
+"start_codon_coord": 2316093,
+"strand": "minus"
+}
+}

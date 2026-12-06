@@ -1,0 +1,1690 @@
+{
+"1002367": {
+"family": "Prevotellaceae",
+"genus": "Leyella",
+"name": "Leyella stercorea DSM 18206",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"1035377": {
+"family": "Yersiniaceae",
+"genus": "Yersinia",
+"name": "Yersinia pestis A1122",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"103855": {
+"family": "Alcaligenaceae",
+"genus": "Bordetella",
+"name": "Bordetella hinzii",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"1048245": {
+"family": "Mycobacteriaceae",
+"genus": "Mycobacterium",
+"name": "Mycobacterium canetti CIPT 140010059",
+"order": "Mycobacteriales",
+"phylum": "Actinomycetota",
+"tax_class": "Actinomycetes"
+},
+"106648": {
+"family": "Moraxellaceae",
+"genus": "Acinetobacter",
+"name": "Acinetobacter bereziniae",
+"order": "Moraxellales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"106649": {
+"family": "Moraxellaceae",
+"genus": "Acinetobacter",
+"name": "Acinetobacter guillouiae",
+"order": "Moraxellales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1069534": {
+"family": "Lactobacillaceae",
+"genus": "Ligilactobacillus",
+"name": "Ligilactobacillus ruminis ATCC 27782",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1095774": {
+"family": "Erwiniaceae",
+"genus": "Pantoea",
+"name": "Pantoea ananatis PA13",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1116232": {
+"family": "Streptomycetaceae",
+"genus": "Streptomyces",
+"name": "Streptomyces acidiscabies 84-104",
+"order": "Kitasatosporales",
+"phylum": "Actinomycetota",
+"tax_class": "Actinomycetes"
+},
+"1128330": {
+"family": "Rhizobiaceae",
+"genus": "Ensifer",
+"name": "Sinorhizobium fredii CCBAU 25509",
+"order": "Hyphomicrobiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"1134687": {
+"family": "Enterobacteriaceae",
+"genus": "Klebsiella",
+"name": "Klebsiella michiganensis",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1140": {
+"family": "Synechococcaceae",
+"genus": "Synechococcus",
+"name": "Synechococcus elongatus PCC 7942 = FACHB-805",
+"order": "Synechococcales",
+"phylum": "Cyanobacteriota",
+"tax_class": "Cyanophyceae"
+},
+"1159197": {
+"family": "Mycoplasmoidaceae",
+"genus": "Mycoplasmoides",
+"name": "Mycoplasmoides gallisepticum VA94_7994-1-7P",
+"order": "Mycoplasmoidales",
+"phylum": "Mycoplasmatota",
+"tax_class": null
+},
+"1159554": {
+"family": "Enterobacteriaceae",
+"genus": "Cronobacter",
+"name": "Cronobacter dublinensis subsp. dublinensis LMG 23823",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1162668": {
+"family": "Nitrospiraceae",
+"genus": "Leptospirillum",
+"name": "Leptospirillum ferrooxidans C2-3",
+"order": "Nitrospirales",
+"phylum": "Nitrospirota",
+"tax_class": "Nitrospiria"
+},
+"1172562": {
+"family": "Helicobacteraceae",
+"genus": "Helicobacter",
+"name": "Helicobacter cinaedi PAGU611",
+"order": "Campylobacterales",
+"phylum": "Campylobacterota",
+"tax_class": "Epsilonproteobacteria"
+},
+"1177185": {
+"family": "Bacillaceae",
+"genus": "Bacillus",
+"name": "Bacillus siamensis KCTC 13613",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1191523": {
+"family": "Melioribacteraceae",
+"genus": "Melioribacter",
+"name": "Melioribacter roseus P3M-2",
+"order": "Ignavibacteriales",
+"phylum": "Ignavibacteriota",
+"tax_class": "Ignavibacteria"
+},
+"1206109": {
+"family": "Johnevansiaceae (SeqCode)",
+"genus": "Candidatus Portiera",
+"name": "Candidatus Portiera aleyrodidarum BT-B-HRs",
+"order": "Johnevansiales (SeqCode)",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1223524": {
+"family": "Dietziaceae",
+"genus": "Dietzia",
+"name": "Dietzia cinnamea NBRC 102147",
+"order": "Mycobacteriales",
+"phylum": "Actinomycetota",
+"tax_class": "Actinomycetes"
+},
+"1227363": {
+"family": "Lactobacillaceae",
+"genus": "Ligilactobacillus",
+"name": "Ligilactobacillus saerimneri 30a",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1229756": {
+"family": "Lactobacillaceae",
+"genus": "Leuconostoc",
+"name": "Leuconostoc gelidum JB7",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1229780": {
+"family": "Microthrixaceae",
+"genus": "Candidatus Neomicrothrix",
+"name": "Candidatus Neomicrothrix parvicella RN1",
+"order": "Acidimicrobiales",
+"phylum": "Actinomycetota",
+"tax_class": "Acidimicrobiia"
+},
+"1235802": {
+"family": "Eubacteriaceae",
+"genus": "Eubacterium",
+"name": "Eubacterium plexicaudatum ASF492",
+"order": "Eubacteriales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"1281486": {
+"family": "Streptococcaceae",
+"genus": "Lactococcus",
+"name": "Lactococcus formosensis",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1309": {
+"family": "Streptococcaceae",
+"genus": "Streptococcus",
+"name": "Streptococcus mutans",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1311": {
+"family": "Streptococcaceae",
+"genus": "Streptococcus",
+"name": "Streptococcus agalactiae",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1313": {
+"family": "Streptococcaceae",
+"genus": "Streptococcus",
+"name": "Streptococcus pneumoniae",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1314": {
+"family": "Streptococcaceae",
+"genus": "Streptococcus",
+"name": "Streptococcus pyogenes",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1324617": {
+"family": "Burkholderiaceae",
+"genus": "Paraburkholderia",
+"name": "Paraburkholderia aspalathi",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"1329": {
+"family": "Streptococcaceae",
+"genus": "Streptococcus",
+"name": "Streptococcus canis",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1343": {
+"family": "Streptococcaceae",
+"genus": "Streptococcus",
+"name": "Streptococcus vestibularis",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"134537": {
+"family": "Burkholderiaceae",
+"genus": "Paraburkholderia",
+"name": "Paraburkholderia fungorum",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"1352": {
+"family": "Enterococcaceae",
+"genus": "Enterococcus",
+"name": "Enterococcus faecium",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"136468": {
+"family": "Vibrionaceae",
+"genus": "Vibrio",
+"name": "Vibrio lentus",
+"order": "Vibrionales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"137591": {
+"family": "Lactobacillaceae",
+"genus": "Weissella",
+"name": "Weissella cibaria",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1389922": {
+"family": "Alcaligenaceae",
+"genus": "Achromobacter",
+"name": "Achromobacter mucicolens",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"1395125": {
+"family": "Prevotellaceae",
+"genus": "Segatella",
+"name": "Segatella salivae F0493",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"1399": {
+"family": "Bacillaceae",
+"genus": "Cytobacillus",
+"name": "Cytobacillus firmus",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1404": {
+"family": "Bacillaceae",
+"genus": "Priestia",
+"name": "Priestia megaterium",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1408": {
+"family": "Bacillaceae",
+"genus": "Bacillus",
+"name": "Bacillus pumilus",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1450527": {
+"family": "Francisellaceae",
+"genus": "Francisella",
+"name": "Francisella tularensis subsp. novicida D9876",
+"order": "Thiotrichales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1453495": {
+"family": "Yersiniaceae",
+"genus": "Yersinia",
+"name": "Yersinia aldovae 670-83",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1463165": {
+"family": "Enterobacteriaceae",
+"genus": "Klebsiella",
+"name": "Klebsiella quasipneumoniae",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1499973": {
+"family": "Enterobacteriaceae",
+"genus": "Escherichia",
+"name": "Escherichia marmotae",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1501": {
+"family": "Clostridiaceae",
+"genus": "Clostridium",
+"name": "Clostridium pasteurianum",
+"order": "Eubacteriales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"1502": {
+"family": "Clostridiaceae",
+"genus": "Clostridium",
+"name": "Clostridium perfringens",
+"order": "Eubacteriales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"1512": {
+"family": "Lachnospiraceae",
+"genus": "Otoolea",
+"name": "[Clostridium] symbiosum",
+"order": "Lachnospirales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"158836": {
+"family": "Enterobacteriaceae",
+"genus": "Enterobacter",
+"name": "Enterobacter hormaechei",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1598": {
+"family": "Lactobacillaceae",
+"genus": "Limosilactobacillus",
+"name": "Limosilactobacillus reuteri",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1632": {
+"family": "Lactobacillaceae",
+"genus": "Limosilactobacillus",
+"name": "Limosilactobacillus oris",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"167542": {
+"family": "Prochlorococcaceae",
+"genus": "Prochlorococcus",
+"name": "Prochlorococcus marinus str. MIT 9515",
+"order": "Synechococcales",
+"phylum": "Cyanobacteriota",
+"tax_class": "Cyanophyceae"
+},
+"180957": {
+"family": "Pectobacteriaceae",
+"genus": "Pectobacterium",
+"name": "Pectobacterium brasiliense",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1812935": {
+"family": "Enterobacteriaceae",
+"genus": "Enterobacter",
+"name": "Enterobacter roggenkampii",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1892": {
+"family": "Streptomycetaceae",
+"genus": "Streptomyces",
+"name": "Streptomyces anulatus",
+"order": "Kitasatosporales",
+"phylum": "Actinomycetota",
+"tax_class": "Actinomycetes"
+},
+"189381": {
+"family": "Bacillaceae",
+"genus": "Rossellomorea",
+"name": "Rossellomorea marisflavi",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"1905730": {
+"family": "Pectobacteriaceae",
+"genus": "Pectobacterium",
+"name": "Pectobacterium parmentieri",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"190893": {
+"family": "Vibrionaceae",
+"genus": "Vibrio",
+"name": "Vibrio coralliilyticus",
+"order": "Vibrionales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1914243": {
+"family": "Enterobacteriaceae",
+"genus": "Citrobacter",
+"name": "Citrobacter europaeus",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"192222": {
+"family": "Campylobacteraceae",
+"genus": "Campylobacter",
+"name": "Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819",
+"order": "Campylobacterales",
+"phylum": "Campylobacterota",
+"tax_class": "Epsilonproteobacteria"
+},
+"195709": {
+"family": "Lysobacteraceae",
+"genus": "Xanthomonas",
+"name": "Xanthomonas arboricola pv. juglandis",
+"order": "Lysobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"1971": {
+"family": "Streptomycetaceae",
+"genus": "Streptomyces",
+"name": "Streptomyces noursei",
+"order": "Kitasatosporales",
+"phylum": "Actinomycetota",
+"tax_class": "Actinomycetes"
+},
+"198628": {
+"family": "Pectobacteriaceae",
+"genus": "Dickeya",
+"name": "Dickeya dadantii 3937",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"2026186": {
+"family": "Bacillaceae",
+"genus": "Bacillus",
+"name": "Bacillus paranthracis",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"2058152": {
+"family": "Enterobacteriaceae",
+"genus": "Klebsiella",
+"name": "Klebsiella grimontii",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"206506": {
+"family": "Alcaligenaceae",
+"genus": "Kerstersia",
+"name": "Kerstersia gyiorum",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"2071710": {
+"family": "Enterobacteriaceae",
+"genus": "Enterobacter",
+"name": "Enterobacter sichuanensis",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"208224": {
+"family": "Enterobacteriaceae",
+"genus": "Enterobacter",
+"name": "Enterobacter kobei",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"208479": {
+"family": "Lachnospiraceae",
+"genus": "Enterocloster",
+"name": "Enterocloster bolteae",
+"order": "Lachnospirales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"208962": {
+"family": "Enterobacteriaceae",
+"genus": "Escherichia",
+"name": "Escherichia albertii",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"208964": {
+"family": "Pseudomonadaceae",
+"genus": "Pseudomonas",
+"name": "Pseudomonas aeruginosa PAO1",
+"order": "Pseudomonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"214851": {
+"family": "Oscillospiraceae",
+"genus": "Subdoligranulum",
+"name": "Subdoligranulum variabile",
+"order": "Eubacteriales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"217203": {
+"family": "Alcaligenaceae",
+"genus": "Achromobacter",
+"name": "Achromobacter spanius",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"217204": {
+"family": "Alcaligenaceae",
+"genus": "Achromobacter",
+"name": "Achromobacter insolitus",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"218284": {
+"family": "Bacillaceae",
+"genus": "Rossellomorea",
+"name": "Rossellomorea vietnamensis",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"218496": {
+"family": "Tropherymataceae",
+"genus": "Tropheryma",
+"name": "Tropheryma whipplei TW08/27",
+"order": "Micrococcales",
+"phylum": "Actinomycetota",
+"tax_class": "Actinomycetes"
+},
+"221822": {
+"family": "Roseobacteraceae",
+"genus": "Phaeobacter",
+"name": "Phaeobacter inhibens",
+"order": "Rhodobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"2219225": {
+"family": "Pseudomonadaceae",
+"genus": "Pseudomonas",
+"name": "Pseudomonas asiatica",
+"order": "Pseudomonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"223283": {
+"family": "Pseudomonadaceae",
+"genus": "Pseudomonas",
+"name": "Pseudomonas syringae pv. tomato str. DC3000",
+"order": "Pseudomonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"223926": {
+"family": "Vibrionaceae",
+"genus": "Vibrio",
+"name": "Vibrio parahaemolyticus RIMD 2210633",
+"order": "Vibrionales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"224308": {
+"family": "Bacillaceae",
+"genus": "Bacillus",
+"name": "Bacillus subtilis subsp. subtilis str. 168",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"238": {
+"family": "Weeksellaceae",
+"genus": "Elizabethkingia",
+"name": "Elizabethkingia meningoseptica",
+"order": "Flavobacteriales",
+"phylum": "Bacteroidota",
+"tax_class": "Flavobacteriia"
+},
+"243230": {
+"family": "Deinococcaceae",
+"genus": "Deinococcus",
+"name": "Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539",
+"order": "Deinococcales",
+"phylum": "Deinococcota",
+"tax_class": "Deinococci"
+},
+"243275": {
+"family": "Treponemataceae",
+"genus": "Treponema",
+"name": "Treponema denticola ATCC 35405",
+"order": "Treponematales",
+"phylum": "Spirochaetota",
+"tax_class": "Spirochaetia"
+},
+"244366": {
+"family": "Enterobacteriaceae",
+"genus": "Klebsiella",
+"name": "Klebsiella variicola",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"246197": {
+"family": "Myxococcaceae",
+"genus": "Myxococcus",
+"name": "Myxococcus xanthus DK 1622",
+"order": "Myxococcales",
+"phylum": "Myxococcota",
+"tax_class": "Myxococcia"
+},
+"2666183": {
+"family": "Pseudomonadaceae",
+"genus": "Pseudomonas",
+"name": "Pseudomonas juntendi",
+"order": "Pseudomonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"2703794": {
+"family": "Yersiniaceae",
+"genus": "Serratia",
+"name": "Serratia nevei",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"272944": {
+"family": "Rickettsiaceae",
+"genus": "Rickettsia",
+"name": "Rickettsia conorii str. Malish 7",
+"order": "Rickettsiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"273123": {
+"family": "Yersiniaceae",
+"genus": "Yersinia",
+"name": "Yersinia pseudotuberculosis IP 32953",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"28108": {
+"family": "Alteromonadaceae",
+"genus": "Alteromonas",
+"name": "Alteromonas macleodii",
+"order": "Alteromonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"28141": {
+"family": "Enterobacteriaceae",
+"genus": "Cronobacter",
+"name": "Cronobacter sakazakii",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"28450": {
+"family": "Burkholderiaceae",
+"genus": "Burkholderia",
+"name": "Burkholderia pseudomallei",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"290434": {
+"family": "Borreliaceae",
+"genus": "Borreliella",
+"name": "Borreliella bavariensis PBi",
+"order": "Spirochaetales",
+"phylum": "Spirochaetota",
+"tax_class": "Spirochaetia"
+},
+"291645": {
+"family": "Bacteroidaceae",
+"genus": "Bacteroides",
+"name": "Bacteroides nordii",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"293387": {
+"family": "Bacillaceae",
+"genus": "Bacillus",
+"name": "Bacillus altitudinis",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"29471": {
+"family": "Pectobacteriaceae",
+"genus": "Pectobacterium",
+"name": "Pectobacterium atrosepticum",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"29485": {
+"family": "Yersiniaceae",
+"genus": "Yersinia",
+"name": "Yersinia rohdei",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"29486": {
+"family": "Yersiniaceae",
+"genus": "Yersinia",
+"name": "Yersinia ruckeri",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"29575": {
+"family": "Alcaligenaceae",
+"genus": "Taylorella",
+"name": "Taylorella equigenitalis",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"299767": {
+"family": "Enterobacteriaceae",
+"genus": "Enterobacter",
+"name": "Enterobacter ludwigii",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"300181": {
+"family": "Yersiniaceae",
+"genus": "Serratia",
+"name": "Serratia ureilytica",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"300852": {
+"family": "Thermaceae",
+"genus": "Thermus",
+"name": "Thermus thermophilus HB8",
+"order": "Thermales",
+"phylum": "Deinococcota",
+"tax_class": "Deinococci"
+},
+"301301": {
+"family": "Lachnospiraceae",
+"genus": "Roseburia",
+"name": "Roseburia hominis",
+"order": "Lachnospirales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"306263": {
+"family": "Campylobacteraceae",
+"genus": "Campylobacter",
+"name": "Campylobacter lari RM2100",
+"order": "Campylobacterales",
+"phylum": "Campylobacterota",
+"tax_class": "Epsilonproteobacteria"
+},
+"312153": {
+"family": "Burkholderiaceae",
+"genus": "Polynucleobacter",
+"name": "Polynucleobacter asymbioticus QLW-P1DMWA-1",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"320483": {
+"family": "Anaplasmataceae",
+"genus": "Anaplasma",
+"name": "Anaplasma marginale str. Florida",
+"order": "Rickettsiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"323848": {
+"family": "Nitrosomonadaceae",
+"genus": "Nitrosospira",
+"name": "Nitrosospira multiformis ATCC 25196",
+"order": "Nitrosomonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"331636": {
+"family": "Chlamydiaceae",
+"genus": "Chlamydia",
+"name": "Chlamydia psittaci 6BC",
+"order": "Chlamydiales",
+"phylum": "Chlamydiota",
+"tax_class": "Chlamydiia"
+},
+"334380": {
+"family": "Rickettsiaceae",
+"genus": "Orientia",
+"name": "Orientia tsutsugamushi str. Ikeda",
+"order": "Rickettsiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"335992": {
+"family": "Candidatus Pelagibacteraceae",
+"genus": "Candidatus Pelagibacter",
+"name": "Candidatus Pelagibacter ubique HTCC1062",
+"order": "Candidatus Pelagibacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"34021": {
+"family": "Rhizobiaceae",
+"genus": "Liberibacter",
+"name": "Candidatus Liberibacter asiaticus",
+"order": "Hyphomicrobiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"349966": {
+"family": "Yersiniaceae",
+"genus": "Yersinia",
+"name": "Yersinia frederiksenii ATCC 33641",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"35790": {
+"family": "Rickettsiaceae",
+"genus": "Rickettsia",
+"name": "Rickettsia japonica",
+"order": "Rickettsiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"35817": {
+"family": "Helicobacteraceae",
+"genus": "Helicobacter",
+"name": "Helicobacter heilmannii",
+"order": "Campylobacterales",
+"phylum": "Campylobacterota",
+"tax_class": "Epsilonproteobacteria"
+},
+"359391": {
+"family": "Brucellaceae",
+"genus": "Brucella",
+"name": "Brucella abortus 2308",
+"order": "Hyphomicrobiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"371601": {
+"family": "Bacteroidaceae",
+"genus": "Bacteroides",
+"name": "Bacteroides xylanisolvens",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"37332": {
+"family": "Nocardiaceae",
+"genus": "Nocardia",
+"name": "Nocardia seriolae",
+"order": "Mycobacteriales",
+"phylum": "Actinomycetota",
+"tax_class": "Actinomycetes"
+},
+"375": {
+"family": "Nitrobacteraceae",
+"genus": "Bradyrhizobium",
+"name": "Bradyrhizobium japonicum",
+"order": "Hyphomicrobiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"375899": {
+"family": "Nostocaceae",
+"genus": "Trichormus",
+"name": "Trichormus variabilis 0441",
+"order": "Nostocales",
+"phylum": "Cyanobacteriota",
+"tax_class": "Cyanophyceae"
+},
+"376620": {
+"family": "Acetobacteraceae",
+"genus": "Gluconobacter",
+"name": "Gluconobacter japonicus",
+"order": "Acetobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"384676": {
+"family": "Pseudomonadaceae",
+"genus": "Pseudomonas",
+"name": "Pseudomonas entomophila L48",
+"order": "Pseudomonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"388396": {
+"family": "Vibrionaceae",
+"genus": "Aliivibrio",
+"name": "Aliivibrio fischeri MJ11",
+"order": "Vibrionales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"391735": {
+"family": "Comamonadaceae",
+"genus": "Verminephrobacter",
+"name": "Verminephrobacter eiseniae EF01-2",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"392021": {
+"family": "Rickettsiaceae",
+"genus": "Rickettsia",
+"name": "Rickettsia rickettsii str. 'Sheila Smith'",
+"order": "Rickettsiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"39482": {
+"family": "Lachnospiraceae",
+"genus": "Faecalicatena",
+"name": "Faecalicatena contorta",
+"order": "Lachnospirales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"39778": {
+"family": "Veillonellaceae",
+"genus": "Veillonella",
+"name": "Veillonella dispar",
+"order": "Veillonellales",
+"phylum": "Bacillota",
+"tax_class": "Negativicutes"
+},
+"411474": {
+"family": "Lachnospiraceae",
+"genus": "Coprococcus",
+"name": "Coprococcus eutactus ATCC 27759",
+"order": "Lachnospirales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"425941": {
+"family": "Prevotellaceae",
+"genus": "Hoylesella",
+"name": "Hoylesella nanceiensis",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"43658": {
+"family": "Pseudoalteromonadaceae",
+"genus": "Pseudoalteromonas",
+"name": "Pseudoalteromonas rubra",
+"order": "Alteromonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"436717": {
+"family": "Moraxellaceae",
+"genus": "Acinetobacter",
+"name": "Acinetobacter oleivorans DR1",
+"order": "Moraxellales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"44250": {
+"family": "Paenibacillaceae",
+"genus": "Paenibacillus",
+"name": "Paenibacillus alvei",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"444178": {
+"family": "Brucellaceae",
+"genus": "Brucella",
+"name": "Brucella ovis ATCC 25840",
+"order": "Hyphomicrobiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"454154": {
+"family": "Prevotellaceae",
+"genus": "Paraprevotella",
+"name": "Paraprevotella clara",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"455632": {
+"family": "Streptomycetaceae",
+"genus": "Streptomyces",
+"name": "Streptomyces griseus subsp. griseus NBRC 13350",
+"order": "Kitasatosporales",
+"phylum": "Actinomycetota",
+"tax_class": "Actinomycetes"
+},
+"470": {
+"family": "Moraxellaceae",
+"genus": "Acinetobacter",
+"name": "Acinetobacter baumannii",
+"order": "Moraxellales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"485": {
+"family": "Neisseriaceae",
+"genus": "Neisseria",
+"name": "Neisseria gonorrhoeae",
+"order": "Neisseriales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"491915": {
+"family": "Anoxybacillaceae",
+"genus": "Anoxybacillus",
+"name": "Anoxybacillus flavithermus WK1",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"492670": {
+"family": "Bacillaceae",
+"genus": "Bacillus",
+"name": "Bacillus velezensis",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"511145": {
+"family": "Enterobacteriaceae",
+"genus": "Escherichia",
+"name": "Escherichia coli str. K-12 substr. MG1655",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"515393": {
+"family": "Pseudomonadaceae",
+"genus": "Pseudomonas",
+"name": "Pseudomonas yamanorum",
+"order": "Pseudomonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"52226": {
+"family": "Selenomonadaceae",
+"genus": "Mitsuokella",
+"name": "Mitsuokella multacida",
+"order": "Selenomonadales",
+"phylum": "Bacillota",
+"tax_class": "Negativicutes"
+},
+"525909": {
+"family": "Acidimicrobiaceae",
+"genus": "Acidimicrobium",
+"name": "Acidimicrobium ferrooxidans DSM 10331",
+"order": "Acidimicrobiales",
+"phylum": "Actinomycetota",
+"tax_class": "Acidimicrobiia"
+},
+"529507": {
+"family": "Morganellaceae",
+"genus": "Proteus",
+"name": "Proteus mirabilis HI4320",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"536231": {
+"family": "Lachnospiraceae",
+"genus": "Roseburia",
+"name": "Roseburia intestinalis L1-82",
+"order": "Lachnospirales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"546": {
+"family": "Enterobacteriaceae",
+"genus": "Citrobacter",
+"name": "Citrobacter freundii",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"546275": {
+"family": "Fusobacteriaceae",
+"genus": "Fusobacterium",
+"name": "Fusobacterium periodonticum ATCC 33693",
+"order": "Fusobacteriales",
+"phylum": "Fusobacteriota",
+"tax_class": "Fusobacteriia"
+},
+"548": {
+"family": "Enterobacteriaceae",
+"genus": "Klebsiella",
+"name": "Klebsiella aerogenes",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"549": {
+"family": "Erwiniaceae",
+"genus": "Pantoea",
+"name": "Pantoea agglomerans",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"550": {
+"family": "Enterobacteriaceae",
+"genus": "Enterobacter",
+"name": "Enterobacter cloacae",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"550540": {
+"family": "Ferrimonadaceae",
+"genus": "Ferrimonas",
+"name": "Ferrimonas balearica DSM 9799",
+"order": "Alteromonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"557760": {
+"family": "Paracoccaceae",
+"genus": "Cereibacter",
+"name": "Cereibacter sphaeroides KD131",
+"order": "Rhodobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"563192": {
+"family": "Desulfovibrionaceae",
+"genus": "Bilophila",
+"name": "Bilophila wadsworthia 3_1_6",
+"order": "Desulfovibrionales",
+"phylum": "Thermodesulfobacteriota",
+"tax_class": "Desulfovibrionia"
+},
+"564": {
+"family": "Enterobacteriaceae",
+"genus": "Escherichia",
+"name": "Escherichia fergusonii",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"571": {
+"family": "Enterobacteriaceae",
+"genus": "Klebsiella",
+"name": "Klebsiella oxytoca",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"572265": {
+"family": "Enterobacteriaceae",
+"genus": "Candidatus Williamhamiltonella",
+"name": "Candidatus Hamiltonella defensa 5AT (Acyrthosiphon pisum)",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"575": {
+"family": "Enterobacteriaceae",
+"genus": "Klebsiella",
+"name": "Klebsiella planticola",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"582": {
+"family": "Morganellaceae",
+"genus": "Morganella",
+"name": "Morganella morganii",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"588": {
+"family": "Morganellaceae",
+"genus": "Providencia",
+"name": "Providencia stuartii",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"592028": {
+"family": "Veillonellaceae",
+"genus": "Dialister",
+"name": "Dialister invisus DSM 15470",
+"order": "Veillonellales",
+"phylum": "Bacillota",
+"tax_class": "Negativicutes"
+},
+"596329": {
+"family": "Peptostreptococcaceae",
+"genus": "Peptostreptococcus",
+"name": "Peptostreptococcus anaerobius 653-L",
+"order": "Peptostreptococcales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"614": {
+"family": "Yersiniaceae",
+"genus": "Serratia",
+"name": "Serratia liquefaciens",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"615": {
+"family": "Yersiniaceae",
+"genus": "Serratia",
+"name": "Serratia marcescens",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"61652": {
+"family": "Yersiniaceae",
+"genus": "Serratia",
+"name": "Serratia rubidaea",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"622": {
+"family": "Enterobacteriaceae",
+"genus": "Shigella",
+"name": "Shigella dysenteriae",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"622312": {
+"family": "Lachnospiraceae",
+"genus": "Roseburia",
+"name": "Roseburia inulinivorans DSM 16841",
+"order": "Lachnospirales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"624": {
+"family": "Enterobacteriaceae",
+"genus": "Shigella",
+"name": "Shigella sonnei",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"630": {
+"family": "Yersiniaceae",
+"genus": "Yersinia",
+"name": "Yersinia enterocolitica",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"633147": {
+"family": "Atopobiaceae",
+"genus": "Olsenella",
+"name": "Olsenella uli DSM 7084",
+"order": "Coriobacteriales",
+"phylum": "Actinomycetota",
+"tax_class": "Coriobacteriia"
+},
+"633699": {
+"family": "Lactobacillaceae",
+"genus": "Lactobacillus",
+"name": "Lactobacillus johnsonii FI9785",
+"order": "Lactobacillales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"636": {
+"family": "Hafniaceae",
+"genus": "Edwardsiella",
+"name": "Edwardsiella tarda",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"645127": {
+"family": "Corynebacteriaceae",
+"genus": "Corynebacterium",
+"name": "Corynebacterium kroppenstedtii DSM 44385",
+"order": "Mycobacteriales",
+"phylum": "Actinomycetota",
+"tax_class": "Actinomycetes"
+},
+"648": {
+"family": "Aeromonadaceae",
+"genus": "Aeromonas",
+"name": "Aeromonas caviae",
+"order": "Aeromonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"661410": {
+"family": "Methylobacteriaceae",
+"genus": "Methylorubrum",
+"name": "Methylorubrum extorquens DM4",
+"order": "Hyphomicrobiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Alphaproteobacteria"
+},
+"665029": {
+"family": "Erwiniaceae",
+"genus": "Erwinia",
+"name": "Erwinia amylovora CFBP1430",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"666": {
+"family": "Vibrionaceae",
+"genus": "Vibrio",
+"name": "Vibrio cholerae",
+"order": "Vibrionales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"666685": {
+"family": "Rhodanobacteraceae",
+"genus": "Rhodanobacter",
+"name": "Rhodanobacter denitrificans",
+"order": "Lysobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"667120": {
+"family": "Hafniaceae",
+"genus": "Edwardsiella",
+"name": "Edwardsiella anguillarum ET080813",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"672": {
+"family": "Vibrionaceae",
+"genus": "Vibrio",
+"name": "Vibrio vulnificus",
+"order": "Vibrionales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"674529": {
+"family": "Bacteroidaceae",
+"genus": "Bacteroides",
+"name": "Bacteroides faecis",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"67827": {
+"family": "Enterobacteriaceae",
+"genus": "Citrobacter",
+"name": "Citrobacter werkmanii",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"683837": {
+"family": "Listeriaceae",
+"genus": "Listeria",
+"name": "Listeria seeligeri serovar 1/2b str. SLCC3954",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"694427": {
+"family": "Paludibacteraceae",
+"genus": "Paludibacter",
+"name": "Paludibacter propionicigenes WB4",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"697329": {
+"family": "Oscillospiraceae",
+"genus": "Hominimerdicola",
+"name": "Hominimerdicola alba 7 = DSM 20455",
+"order": "Eubacteriales",
+"phylum": "Bacillota",
+"tax_class": "Clostridia"
+},
+"706434": {
+"family": "Veillonellaceae",
+"genus": "Megasphaera",
+"name": "Megasphaera micronuciformis F0359",
+"order": "Veillonellales",
+"phylum": "Bacillota",
+"tax_class": "Negativicutes"
+},
+"715": {
+"family": "Pasteurellaceae",
+"genus": "Actinobacillus",
+"name": "Actinobacillus pleuropneumoniae",
+"order": "Pasteurellales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"72360": {
+"family": "Bacillaceae",
+"genus": "Bacillus",
+"name": "Bacillus mojavensis",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"72557": {
+"family": "Alcaligenaceae",
+"genus": "Achromobacter",
+"name": "Achromobacter ruhlandii",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"72758": {
+"family": "Staphylococcaceae",
+"genus": "Staphylococcus",
+"name": "Staphylococcus capitis subsp. capitis",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"742726": {
+"family": "Barnesiellaceae",
+"genus": "Barnesiella",
+"name": "Barnesiella intestinihominis YIT 11860",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"742767": {
+"family": "Dysgonomonadaceae",
+"genus": "Dysgonomonas",
+"name": "Dysgonomonas mossii DSM 22836",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"745277": {
+"family": "Yersiniaceae",
+"genus": "Rahnella",
+"name": "Rahnella aquatilis CIP 78.65 = ATCC 33071",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"756892": {
+"family": "Moraxellaceae",
+"genus": "Acinetobacter",
+"name": "Acinetobacter indicus",
+"order": "Moraxellales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"758": {
+"family": "Pasteurellaceae",
+"genus": "Rodentibacter",
+"name": "Rodentibacter pneumotropicus",
+"order": "Pasteurellales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"758847": {
+"family": "Leptospiraceae",
+"genus": "Leptospira",
+"name": "Leptospira santarosai serovar Shermani str. LT 821",
+"order": "Leptospirales",
+"phylum": "Spirochaetota",
+"tax_class": "Leptospiria"
+},
+"759914": {
+"family": "Brachyspiraceae",
+"genus": "Brachyspira",
+"name": "Brachyspira pilosicoli 95/1000",
+"order": "Brachyspirales",
+"phylum": "Spirochaetota",
+"tax_class": "Spirochaetia"
+},
+"760192": {
+"family": "Haliscomenobacteraceae",
+"genus": "Haliscomenobacter",
+"name": "Haliscomenobacter hydrossis DSM 1100",
+"order": "Saprospirales",
+"phylum": "Bacteroidota",
+"tax_class": "Saprospiria"
+},
+"762983": {
+"family": "Succinivibrionaceae",
+"genus": "Succinatimonas",
+"name": "Succinatimonas hippei YIT 12066",
+"order": "Aeromonadales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"768492": {
+"family": "Yersiniaceae",
+"genus": "Serratia",
+"name": "Serratia plymuthica AS9",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+},
+"818": {
+"family": "Bacteroidaceae",
+"genus": "Bacteroides",
+"name": "Bacteroides thetaiotaomicron",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"821": {
+"family": "Bacteroidaceae",
+"genus": "Phocaeicola",
+"name": "Phocaeicola vulgatus",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"83332": {
+"family": "Mycobacteriaceae",
+"genus": "Mycobacterium",
+"name": "Mycobacterium tuberculosis H37Rv",
+"order": "Mycobacteriales",
+"phylum": "Actinomycetota",
+"tax_class": "Actinomycetes"
+},
+"83462": {
+"family": "Myxococcaceae",
+"genus": "Corallococcus",
+"name": "Corallococcus exiguus",
+"order": "Myxococcales",
+"phylum": "Myxococcota",
+"tax_class": "Myxococcia"
+},
+"868129": {
+"family": "Prevotellaceae",
+"genus": "Prevotella",
+"name": "Prevotella bivia DSM 20514",
+"order": "Bacteroidales",
+"phylum": "Bacteroidota",
+"tax_class": "Bacteroidia"
+},
+"901": {
+"family": "Desulfovibrionaceae",
+"genus": "Desulfovibrio",
+"name": "Desulfovibrio piger",
+"order": "Desulfovibrionales",
+"phylum": "Thermodesulfobacteriota",
+"tax_class": "Desulfovibrionia"
+},
+"926569": {
+"family": "Anaerolineaceae",
+"genus": "Anaerolinea",
+"name": "Anaerolinea thermophila UNI-1",
+"order": "Anaerolineales",
+"phylum": "Chloroflexota",
+"tax_class": "Anaerolineae"
+},
+"93061": {
+"family": "Staphylococcaceae",
+"genus": "Staphylococcus",
+"name": "Staphylococcus aureus subsp. aureus NCTC 8325",
+"order": "Caryophanales",
+"phylum": "Bacillota",
+"tax_class": "Bacilli"
+},
+"936155": {
+"family": "Helicobacteraceae",
+"genus": "Helicobacter",
+"name": "Helicobacter felis ATCC 49179",
+"order": "Campylobacterales",
+"phylum": "Campylobacterota",
+"tax_class": "Epsilonproteobacteria"
+},
+"945713": {
+"family": "Ignavibacteriaceae",
+"genus": "Ignavibacterium",
+"name": "Ignavibacterium album JCM 16511",
+"order": "Ignavibacteriales",
+"phylum": "Ignavibacteriota",
+"tax_class": "Ignavibacteria"
+},
+"977880": {
+"family": "Burkholderiaceae",
+"genus": "Cupriavidus",
+"name": "Cupriavidus taiwanensis LMG 19424",
+"order": "Burkholderiales",
+"phylum": "Pseudomonadota",
+"tax_class": "Betaproteobacteria"
+},
+"99287": {
+"family": "Enterobacteriaceae",
+"genus": "Salmonella",
+"name": "Salmonella enterica subsp. enterica serovar Typhimurium str. LT2",
+"order": "Enterobacterales",
+"phylum": "Pseudomonadota",
+"tax_class": "Gammaproteobacteria"
+}
+}
