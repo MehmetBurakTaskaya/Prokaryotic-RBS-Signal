@@ -144,6 +144,7 @@ def main() -> int:
                 tax_class=lin.get("tax_class"), phylum=lin.get("phylum"),
                 strand=row["strand"], slice_offset=row["slice_offset"],
                 cds_start=row["slice_start"], fetched=fetched,
+                context=row["context"],
                 window=fetched[:-3], start_codon=fetched[-3:],
                 window_gc=gc_fraction(fetched[:-3])))
     df = pd.DataFrame(rows)

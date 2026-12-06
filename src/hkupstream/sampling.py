@@ -32,6 +32,12 @@ from .ncbi import request
 
 SLICE_FRACTIONS = (0.20, 0.50, 0.80)
 SLICE_NT = 150_000
+# Folding needs more sequence than the analysed window: whether the ribosome can
+# reach the Shine--Dalgarno region depends on structure that forms outside it,
+# on both sides of the start codon.  So a longer context is kept per gene, and
+# the analysed window stays the 30 nt before the codon.
+CONTEXT_UPSTREAM = 80
+CONTEXT_DOWNSTREAM = 40
 GENOME_QUERY = ('txid{taxid}[Organism:exp] AND srcdb_refseq[prop] '
                 'AND "complete genome"[title] AND biomol_genomic[prop]')
 
@@ -108,23 +114,45 @@ def fetch_slice(accession: str, start: int, stop: int) -> tuple[str, str]:
 COMPLEMENT = str.maketrans("ACGTN", "TGCAN")
 
 
+def _extract(sequence: str, anchor: int, strand: str, before: int, after: int):
+    """`before` nt 5' of the start codon plus `after` nt from it, in gene orientation.
+
+    ``anchor`` is the 1-based coordinate of the codon's first base on the plus
+    strand for a plus-strand gene, and of its last base for a minus-strand one.
+    """
+    if strand == "plus":
+        lo, hi = anchor - before, anchor + after - 1
+        if lo < 1 or hi > len(sequence):
+            return None
+        out = sequence[lo - 1:hi]
+    else:
+        lo, hi = anchor - after + 1, anchor + before
+        if lo < 1 or hi > len(sequence):
+            return None
+        out = sequence[lo - 1:hi].translate(COMPLEMENT)[::-1]
+    if len(out) != before + after or set(out) - set("ACGT"):
+        return None
+    return out
+
+
 def windows_from_slice(table: str, sequence: str, upstream: int,
                        codon: int = 3) -> list[dict]:
-    """One window per CDS that has its whole upstream region inside the slice."""
+    """One record per CDS whose window and folding context are both in the slice.
+
+    A gene whose context runs off the edge of the slice is dropped rather than
+    padded, so every record carries the same amount of sequence and the folding
+    energies stay comparable.
+    """
     rows = []
     for start, stop, strand in parse_cds(table):
-        if strand == "plus":
-            lo, hi = start - upstream, start + codon - 1       # 1-based inclusive
-            if lo < 1 or hi > len(sequence):
-                continue
-            fetched = sequence[lo - 1:hi]
-        else:
-            lo, hi = stop - codon + 1, stop + upstream
-            if lo < 1 or hi > len(sequence):
-                continue
-            fetched = sequence[lo - 1:hi].translate(COMPLEMENT)[::-1]
-        if len(fetched) != upstream + codon or set(fetched) - set("ACGT"):
+        anchor = start if strand == "plus" else stop
+        fetched = _extract(sequence, anchor, strand, upstream, codon)
+        if fetched is None:
+            continue
+        context = _extract(sequence, anchor, strand,
+                           CONTEXT_UPSTREAM, codon + CONTEXT_DOWNSTREAM)
+        if context is None:
             continue
         rows.append(dict(strand=strand, slice_start=start, slice_stop=stop,
-                         fetched=fetched))
+                         fetched=fetched, context=context))
     return rows
