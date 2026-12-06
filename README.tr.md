@@ -53,7 +53,7 @@ kadarının ayakta kaldığını görebiliyor.
 | Motif tanımı | iç içe geçmiş düz kelime listeleri, en 5' eşleşme kazanıyor | 16S 3' ucuna karşı en yakın komşu dupleks serbest enerjisi, konumuyla birlikte |
 | Güven aralığı | yok | dizilere göre değil, cinslere göre bootstrap |
 | *E. coli* kümesi | 48 gen, 3'ü zaten keşif setinde; 5'i kodlamayan RNA | *Escherichia* keşif setinden çıkarıldı; k-mer'ler teste bakmadan önce sabitlendi; iki negatif kontrol |
-| Yeniden üretilebilirlik | tek script, sabit Windows yolları, çalışmayan bir indirici | `bash scripts/run_all.sh`, önbellekli çekim, sabit tohum, 58 test |
+| Yeniden üretilebilirlik | tek script, sabit Windows yolları, çalışmayan bir indirici | `bash scripts/run_all.sh`, önbellekli çekim, sabit tohum, baytı baytına aynı çıktı, 59 test |
 
 Dizilerin kendisi sağlam çıktı. Güncel NCBI koordinatlarından yeniden
 çekildiğinde **345 pencerenin 343'ü** 2023'teki dizilerle baz baz aynı; farklı

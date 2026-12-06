@@ -52,7 +52,7 @@ survives correction for repeated sampling of the same clade.
 | Motif definition | nested literal motif lists, first and most 5' match wins | nearest-neighbour duplex free energy against the 16S 3' tail, position recorded |
 | Confidence | none | bootstrap over genera, not over sequences |
 | *E. coli* set | 48 genes, 3 of them already in the discovery set; 5 are non-coding RNA | *Escherichia* removed from discovery; k-mers fixed before the test; two negative controls |
-| Reproducibility | one script, hard-coded Windows paths, a placeholder downloader | `bash scripts/run_all.sh`, cached fetch, fixed seed, 59 tests |
+| Reproducibility | one script, hard-coded Windows paths, a placeholder downloader | `bash scripts/run_all.sh`, cached fetch, fixed seed, byte-identical reruns, 59 tests |
 
 The sequences themselves held up. Refetched from current NCBI coordinates,
 **343 of 345** windows are identical to the 2023 strings base for base; the two
