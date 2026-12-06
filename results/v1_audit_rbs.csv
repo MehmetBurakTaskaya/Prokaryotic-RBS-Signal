@@ -1,0 +1,3 @@
+motif_set,n_sequences,n_with_no_motif,median_nt_upstream_of_codon,n_in_sd_band_5_13,pct_in_sd_band,n_calls_that_are_the_start_codon,n_short_call_despite_longer_motif
+canonical,300,115,13.0,115,62.2,0,9
+selected,300,41,11.0,157,60.6,19,15

@@ -1,0 +1,2 @@
+n_rows,n_species,n_genera,n_phyla,n_genes,window_length,rows_whose_codon_is_a_start_codon,distinct_windows,rows_sharing_a_window,largest_identical_group,genome_gc_known,window_gc_min,window_gc_max
+345,212,130,16,51,30,337,288,57,34,345,0.067,0.8
