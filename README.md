@@ -3,75 +3,98 @@
 **Does the 30 nt before a bacterial start codon carry signal beyond base
 composition and shared ancestry?**
 
-The sequences analysed here were collected for my 2023 B.Sc. graduation project
-([graduation-thesis-project](https://github.com/MehmetBurakTaskaya/graduation-thesis-project)).
-This is a new analysis of them, with a null model behind every count. Where the
-code and the tables below say *v1*, they mean that 2023 analysis.
+The sequences in the first dataset were collected for my 2023 B.Sc. graduation
+project ([graduation-thesis-project](https://github.com/MehmetBurakTaskaya/graduation-thesis-project)).
+This is a new analysis of them, plus a second dataset built to test whether the
+answer holds across bacteria. Where the code and the tables say *v1*, they mean
+that 2023 analysis.
 
-> **What the runs say.** The 2023 headline result — recurring
-> "conserved motifs" in the 30 nt before bacterial start codons — does not
-> survive a null model. For every k-mer length from 6 to 33, a mean of **87 %**
-> of the top k-mer's count comes from **one** *gapA* window that appears
-> **34 times**, once for each of 34 enterobacterial species. Collapse identical
-> windows and the excess disappears (p = 0.08 to 0.96 for lengths 4 to 8).
-> But the window is not empty: scored by how well it can pair with the 3' tail
-> of the 16S rRNA, **69.7 %** of windows form their best helix 5–13 nt before
-> the start codon, where the null expects 21.1 % (p = 0.005). That signal
-> survives dereplication, is flat across genome GC, and transfers to a
-> genuinely held-out *E. coli* set. **Counting k-mers by frequency finds the
-> sampling; scoring them by phylogenetic breadth and by base-pairing finds the
-> biology.**
+> **What the runs say.** The 2023 headline result — recurring "conserved
+> motifs" upstream of bacterial start codons — does not survive a null model.
+> For every k-mer length from 6 to 33, a mean of **87 %** of the top k-mer's
+> count comes from **one** *gapA* window that appears **34 times**, once per
+> enterobacterial species. Collapse identical windows and the excess disappears.
+> What is really there is positional: scored against the 3' tail of the 16S
+> rRNA, helices cluster 5–13 nt before the start codon — **47 %** of windows in
+> the first dataset against **32 %** under a composition-matched null, and
+> **56 %** against **31 %** in the second. The second dataset then does
+> something the first could not: it **predicts**. Predictions written from the
+> literature and committed before the data existed all held —
+> Bacteroidota pairs far more weakly than Bacillota (**+0.5** vs
+> **−4.6 kcal/mol**, intervals disjoint), and the gap survives inside every GC
+> stratum, with the confounder pointing the other way.
 
-![Frequency and breadth rank 6-mers differently](docs/media/frequency-vs-breadth.png)
+![Shine–Dalgarno strength across 45 phyla, with the GC control](docs/media/phylum-prediction.png)
 
-Enrichment against a composition-matched null still puts clade-restricted k-mers
-first: the top twenty k-mers by enrichment sit in a median of **2.5** taxonomic
-orders. The canonical Shine–Dalgarno motifs sit in a median of **11**.
+## Two datasets, and why there are two
 
-## The question
+| | Dataset 1 — the 2023 set | Dataset 2 — the frame |
+|---|---|---|
+| What it is | 300 windows, six housekeeping genes, 222 species | 34,650 windows, one replicon per bacterial order |
+| How it was selected | not recorded | a rule in one sentence, in `src/hkupstream/sampling.py` |
+| Clade balance | 199 of 345 rows are Pseudomonadota | 231 orders, 45 phyla, one genome each |
+| What it can answer | what the 2023 analysis was counting | whether the signal holds across bacteria |
+| What it cannot | anything about bacteria in general | anything about those six genes in particular |
 
-Is there sequence signal in the 30 nt immediately 5' of bacterial housekeeping
-genes, beyond what base composition and shared ancestry already explain?
+The first dataset is kept because the point of this repository is to audit it,
+and an audit that quietly swaps the data proves nothing. The second exists
+because no statistical correction repairs a sampling frame that was never
+written down: dereplication and lineage weighting reduce the weight of an
+over-sampled clade, but cannot tell you which clades were never sampled.
 
-That is the question the 2023 project asked. What changed is the standard
-of evidence: every count here is compared with a null model, every count is per
-sequence rather than per overlapping occurrence, and every result is reported
-under four counting regimes so that the reader can watch how much of it
-survives correction for repeated sampling of the same clade.
+The rule for the second dataset, in full:
+
+> Every taxonomic order of Bacteria with at least one complete RefSeq genomic
+> sequence contributes exactly one replicon — its longest, ties broken by
+> accession. From each replicon, three 150 kb slices at 20 %, 50 % and 80 % of
+> its length contribute every protein-coding gene lying wholly inside them with
+> its upstream region and folding context to spare. Up to 150 genes per
+> replicon are kept, drawn with the repository's fixed seed.
+
+One replicon per *order* because that is the level at which the first dataset
+was most unbalanced. Three spread slices because gene content varies along a
+replicon. A cap per replicon so a large genome does not outvote a small one.
+99.8 % of the resulting windows end in a recognised start codon, which is the
+check that the coordinates are right.
+
+This is still not a random sample of bacteria — which orders have a complete
+genome in RefSeq reflects where research attention went. The difference is that
+the rule is written down.
 
 ## Where this differs from the 2023 analysis
 
 | | 2023 analysis | Here |
 |---|---|---|
-| Window | 33 nt called "upstream"; its last 3 nt are in fact the start codon (337/345) | 30 nt, codon excluded, positions labelled −30…−1 from the codon |
-| Provenance | the 33 nt string only | gene ID, RefSeq accession, strand, genomic coordinate, taxonomy, genome GC |
-| Counting | every overlapping occurrence, all windows pooled | per sequence; k-mers counted once per window |
+| Window | 33 nt called "upstream"; its last 3 nt are the start codon | 30 nt, codon excluded, positions −30…−1 from the codon |
+| Provenance | the 33 nt string only | gene ID, accession, strand, coordinate, taxonomy, genome GC |
+| Counting | every overlapping occurrence, all windows pooled | per sequence; a k-mer counted once per window |
 | Null model | none | mononucleotide, dinucleotide (Altschul–Erickson) and column shuffles |
-| Repeated sequences | counted as independent observations | four regimes: raw, exact-duplicate collapse, one window per genus, genus weighting |
+| Repeated sequences | counted as independent observations | four regimes, plus one nested taxonomic model |
 | Multiple testing | none | Benjamini–Hochberg across all k-mers of a length |
-| Motif definition | nested literal motif lists, first and most 5' match wins | nearest-neighbour duplex free energy against the 16S 3' tail, position recorded |
-| Confidence | none | bootstrap over genera, not over sequences |
-| *E. coli* set | 48 genes, 3 of them already in the discovery set; 5 are non-coding RNA | *Escherichia* removed from discovery; k-mers fixed before the test; two negative controls |
-| Reproducibility | one script, hard-coded Windows paths, a placeholder downloader | `bash scripts/run_all.sh`, cached fetch, fixed seed, byte-identical reruns, 59 tests |
+| Motif definition | nested literal motif lists, first and most 5′ match wins | ViennaRNA duplex energy against the 16S 3′ tail, plus the cost of opening the site |
+| Confidence | none | bootstrap over genera; nested variance components |
+| Sampling frame | unrecorded | a stated rule, and a second dataset built from it |
+| Predictions | none | written and committed before the data existed |
+| Reproducibility | one script, hard-coded paths, a placeholder downloader | `bash scripts/run_all.sh`, cached fetch, fixed seed, byte-identical reruns, 69 tests |
 
-The sequences themselves held up. Refetched from current NCBI coordinates,
-**343 of 345** windows are identical to the 2023 strings base for base; the two
+The sequences themselves held up: refetched from current NCBI coordinates,
+**343 of 345** windows are identical to the 2023 strings base for base. The two
 that differ are genes whose annotated start has moved since. The problem was
 never the data.
 
 ## What the 2023 analysis was counting
 
-![One repeated window supplies most of v1's signal](docs/media/pseudoreplication.png)
+![One repeated window supplies most of the 2023 signal](docs/media/pseudoreplication.png)
 
 The 300-sequence survey set contains 73 rows that share a window with another
 row. The largest group is a single *gapA* window repeated 34 times — 34 of the
-50 *gapA* rows — once for each of 34 species of *Citrobacter*, *Klebsiella*,
+50 *gapA* rows — once each for 34 species of *Citrobacter*, *Klebsiella*,
 *Enterobacter* and their relatives. Because that analysis pooled all windows and
 counted every overlapping occurrence, that one window contributed 34 counts to
 every k-mer inside it.
 
-Run its own statistic against a dinucleotide-preserving null and the
-reading changes completely:
+Run its own statistic against a dinucleotide-preserving null and the reading
+changes completely:
 
 - at length 3 the commonest k-mer (AAA, 391 occurrences) is **less** frequent
   than the null expects (p = 0.99);
@@ -80,103 +103,152 @@ reading changes completely:
 - collapse identical windows and lengths 4 to 8 become indistinguishable from
   the null (p = 0.08 to 0.96).
 
-The motif search had three separate problems. Its motif list was nested, so
-`AGG`, `AGGA`, `GGAGG` and `AGGAGG` could not be compared; the rule picked the
-match with the smallest index, that is the one **furthest** from the start
-codon, so in 9 windows a bare `AGG` was reported although a longer canonical
-motif sat closer in; and 115 of 300 windows matched nothing at all, so the
-published bar chart was built on 185. In the second, "selected" motif list,
-`AATG` is not a ribosome-binding motif: 19 of its 45 calls are the start codon
-itself, which the window had silently included.
+The motif search had three separate problems. Its list was nested, so `AGG`,
+`AGGA`, `GGAGG` and `AGGAGG` could not be compared; the rule picked the match
+with the smallest index, that is the one **furthest** from the start codon, so
+in 9 windows a bare `AGG` was reported although a longer canonical motif sat
+closer in; and 115 of 300 windows matched nothing, so the published bar chart
+rested on 185. In the second, "selected" list, `AATG` is not a ribosome-binding
+motif: 19 of its 45 calls are the start codon itself, which the window had
+silently included.
+
+### Frequency ranks the sampling; breadth ranks the biology
+
+![Frequency and breadth rank 6-mers differently](docs/media/frequency-vs-breadth.png)
+
+Enrichment against a composition-matched null is not enough on its own. It still
+puts clade-restricted k-mers first: the top twenty by enrichment sit in a median
+of **2.5** taxonomic orders, while the canonical Shine–Dalgarno k-mers sit in a
+median of **11**. CTGGTG is 24× enriched and confined to one order; AGGAGG is
+4.8× enriched and spread over eleven. Counting cannot tell these apart;
+phylogenetic breadth can.
 
 ## What is actually in the window
 
 ![Information content and base composition by position](docs/media/position-information.png)
 
-Scoring each window by the most stable contiguous helix it can form with the
-16S 3' tail — nearest-neighbour RNA parameters, Watson–Crick pairs only —
-249 of 300 windows can pair over at least 4 bp. Where those helices sit is the
-result:
-
 ![16S pairing clusters at the spacing a ribosome needs](docs/media/sd-profile.png)
 
-- **69.7 %** of best helices end 5–13 nt before the start codon; the null
-  expects **21.1 %** (p = 0.005, the floor at 200 shuffles).
-- Median duplex free energy is **−3.6 kcal/mol** against **−2.50** under the
-  null (p = 0.005).
-- After collapsing identical windows the fraction is **63.8 %**
-  (95 % CI 55.7–70.8, bootstrapped over genera).
+Scoring each window by the best duplex it can form with the 16S 3′ tail, helices
+concentrate where a ribosome needs them. In the first dataset **47 %** of best
+helices end 5–13 nt before the start codon against **32 %** under the null
+(p = 0.005); in the second, **56 %** against **31 %** (p = 0.010). The profile
+peaks sharply at 6 nt.
 
-The peak is sharp and sits at 6 nt, which is the spacing the Shine–Dalgarno
-literature reports.
+### How much of that depends on the scoring model
 
-### Genome GC is not the explanation
+More than is comfortable, and it is reported rather than buried.
 
-![GC does not drive either signal](docs/media/gc-confounder.png)
+| duplex model | in the 5–13 nt band | null | ratio |
+|---|---|---|---|
+| contiguous Watson–Crick, hand-written | 69.7 % | 21.1 % | 3.3× |
+| ViennaRNA `duplexfold` | 47.0 % | 31.6 % | 1.5× |
 
-Genome GC across these species runs from 27 % to 73 %, so a purine-rich motif
-could in principle be common for compositional reasons alone. I expected to
-find that; the data do not support it. No tested motif shows a GC slope beyond
-about one standard error (|z| ≤ 1.16 for AGGAGG, GGAGG, AGGA, GGAG, AAGGA,
-TGAGG, AATG), and the fraction of helices in the 5–13 nt band is flat across GC
-quartiles (62 %, 72 %, 61 %, 61 %). A checked confounder that turns out not to
-bite is still worth reporting.
+Both give p = 0.005, so the positional signal holds either way — but the
+restrictive model overstates its size. It almost never finds a helix in shuffled
+sequence, which flatters the real data. The two energies correlate at 0.85 and
+agree on band membership for only 58 % of windows. **ViennaRNA is the one to
+trust**, and an earlier version of this README quoted the larger number;
+`scripts/compare_scoring.py` reproduces the comparison.
+
+ViennaRNA also adds something the hand-written model could not express: **88 %**
+of sites are at least partly folded shut by the mRNA's own structure, at a median
+cost of 3.8 kcal/mol to open. Pairing strength alone is the wrong quantity.
+
+### Genome GC, in the first dataset
+
+![GC does not drive either signal there](docs/media/gc-confounder.png)
+
+Within the first dataset no tested motif shows a GC slope beyond about one
+standard error (|z| ≤ 1.16), and the in-band fraction is flat across GC
+quartiles. I expected GC to confound and it did not. The second dataset tells a
+more interesting story, below.
 
 ### A held-out test that is actually held out
 
 ![The k-mers do not transfer; the pairing does](docs/media/holdout.png)
 
 Every *Escherichia* row leaves the discovery set, k-mers are chosen on what
-remains, and only then is the *E. coli* set opened. The five k-mers with the
-strongest enrichment on the discovery set — CTGGTG, GCTGGT, ATTCAC, GGGGTG,
-TAGCTG — occur in **0 of 48** held-out windows. The duplex score does carry
-over: real windows pair better than their own dinucleotide shuffles
-(AUC 0.60, p = 0.048) and better than the 30 nt at the far end of the same
-fetch, 121–150 nt upstream (AUC 0.63, p = 0.011).
+remains, and only then is the *E. coli* set opened. The five with the strongest
+enrichment occur in **0 of 48** held-out windows. The duplex score does carry
+over, modestly: real windows pair better than their own dinucleotide shuffles
+(AUC 0.60, p = 0.048) and better than the 30 nt at the far end of the same fetch
+(AUC 0.63, p = 0.011). Five of those 48 genes are not translated at all —
+`ssrA`, `rnpB`, `rrsB`, `rrsD` and `rrlB`. The 2023 analysis searched all 48 for
+a ribosome binding site.
 
-Five of those 48 genes are not translated at all — `ssrA` (tmRNA), `rnpB`
-(RNase P RNA), `rrsB` and `rrsD` (16S rRNA) and `rrlB` (23S rRNA). The 2023 analysis
-searched all 48 for a ribosome-binding site.
+## Does it hold across bacteria? The predictions
+
+`docs/prediction.md` was committed **before the second dataset existed**, so
+what follows is a test rather than a description. The predictions come from
+Nakagawa et al. (2010), who found Shine–Dalgarno usage varying between phyla
+with independent losses, and Accetto & Avguštin (2011), who found a general
+absence of the Shine–Dalgarno sequence in Bacteroidetes together with AT-richer,
+less structured 5′ UTRs.
+
+| | prediction | result | holds |
+|---|---|---|---|
+| P1 | a substantial share of the variance sits at phylum and order level | phylum 15 %, order 4 %, gene to gene 81 % | partly |
+| P2 | Bacteroidota pairs more weakly than Bacillota | **+0.51** [0.35, 0.66] vs **−4.56** [−4.69, −4.43] kcal/mol, intervals disjoint | yes |
+| P3 | Cyanobacteriota sits below the median phylum | −0.43 against a median of −1.82 | yes |
+| P4 | Bacteroidota sites are more accessible | opening cost 3.26 vs 3.50 kcal/mol | yes, narrowly |
+
+P1 is the honest "partly": the phylum level carries real structure — 15 % of
+variance across 45 phyla is not nothing — but four fifths of the variation is
+gene to gene inside a genome, which no account of phylogeny will explain.
+
+The ordering is biologically legible without being told to be. The strongest
+phyla are Fusobacteriota (−5.45), Bacillota (−4.56, with **81 %** of helices in
+the band) and Thermotogota (−4.45). The weakest include Bacteroidota and, around
+it, its relatives: Rhodothermota is the weakest of all 45 phyla, with Balneolota
+and Chlorobiota nearby. Nothing in the method knows those phyla are related.
+
+**The confounder points the wrong way, which is the strongest part.** Across
+phyla, GC and score do correlate (r = +0.46; GC-rich phyla score weaker). But
+Bacteroidota is *AT-richer* than Bacillota (GC 0.29 vs 0.39) and still scores
+5 kcal/mol weaker, and the gap holds inside every GC stratum — about −5.0 for
+Bacillota against about 0.0 for Bacteroidota at every level of composition. A
+compositional explanation would have had to work in reverse.
 
 ## Running it
 
 ```bash
 pip install -e ".[dev]"
 bash scripts/run_all.sh          # fetch (cached), build, audit, analyse, draw
-pytest                           # 59 tests
+pytest                           # 69 tests
 ```
 
-The fetch step writes JSON caches under `data/interim/` and never refetches
-what is there, so only the first run contacts NCBI (about six minutes, one
-request at a time as NCBI asks). Everything after it is deterministic: one
-seed, in `src/hkupstream/__init__.py`.
+The fetch steps cache under `data/interim/` and never refetch, so only the first
+run contacts NCBI — about six minutes for the first dataset and about twenty for
+the second, one request at a time as NCBI asks. Everything after is
+deterministic: one seed, in `src/hkupstream/__init__.py`, and a rerun writes the
+same bytes.
 
 | Path | What it holds |
 |---|---|
-| `src/hkupstream/` | the package: nulls, k-mers, dereplication, duplex scoring, statistics, figures |
-| `scripts/` | one script per stage, each runnable on its own |
-| `results/` | every table a figure or a claim in this README rests on |
+| `src/hkupstream/` | nulls, k-mers, dereplication, duplex scoring, taxonomic variance, sampling, figures |
+| `scripts/` | one script per stage, each runnable alone |
+| `results/` | every table a figure or a claim here rests on |
 | `data/raw/` | the two 2023 spreadsheets, untouched |
+| `docs/prediction.md` | the predictions, committed before the data |
 | `docs/v1_original_script.py` | the 2023 script, kept for the audit |
 
 ## Limitations
 
-- **The sample is not a random sample of bacteria.** How the 300 sequences were
-  chosen in 2023 is not recorded, and 199 of 345 rows are Pseudomonadota. The
-  corrections here reduce the weight of over-sampled clades; they cannot
-  reconstruct a sampling frame that was never written down.
+- **Neither dataset is a random sample of bacteria.** The first has no recorded
+  selection rule; the second has a stated one, but RefSeq completeness is itself
+  a research-attention bias.
 - **30 nt is the wrong window for promoters.** The −35 and −10 elements sit
-  further upstream than this window reaches, so nothing here speaks to
-  transcription initiation.
-- **The duplex model is an approximation.** Contiguous Watson–Crick helices
-  only: no wobble pairs, no bulges, no loops, and no competition from mRNA
-  secondary structure. It ranks windows sensibly but its free energies are not
-  physical predictions.
-- **Genome GC is estimated**, from one 50 kb slice taken from the middle of each
-  replicon, because the NCBI Datasets API is not reachable from the environment
-  this was run in.
-- **Permutation p-values have a floor** of 1/(n+1): with 200 shuffles the
-  smallest reportable value is 0.005, and several results sit at it.
+  further upstream, so nothing here speaks to transcription initiation.
+- **The duplex model is still a model.** ViennaRNA's energies are physical, but
+  the score ignores ribosomal protein S1, leaderless initiation, and everything
+  about the ribosome that is not base pairing — and those are exactly the
+  mechanisms the weak phyla are thought to use.
+- **Accessibility is computed on 120 nt of context** around the start codon, not
+  on the folded transcript.
+- **Genome GC in the first dataset is estimated** from one 50 kb slice per
+  replicon, because the NCBI Datasets API is not reachable here.
+- **Permutation p-values have a floor** of 1/(n+1): several results sit on it.
 - **Nothing here is experimental.** Every claim is about sequence statistics.
 
 ## References
@@ -192,8 +264,7 @@ Verified against PubMed and Crossref; DOIs link to the records.
    usage. *Mol Biol Evol* 1985;2(6):526–38.
    [10.1093/oxfordjournals.molbev.a040370](https://doi.org/10.1093/oxfordjournals.molbev.a040370)
 3. Benjamini Y, Hochberg Y. Controlling the false discovery rate: a practical
-   and powerful approach to multiple testing. *J R Stat Soc B*
-   1995;57(1):289–300.
+   and powerful approach to multiple testing. *J R Stat Soc B* 1995;57(1):289–300.
    [10.1111/j.2517-6161.1995.tb02031.x](https://doi.org/10.1111/j.2517-6161.1995.tb02031.x)
 4. Hurlbert SH. Pseudoreplication and the design of ecological field
    experiments. *Ecol Monogr* 1984;54(2):187–211.
@@ -206,21 +277,28 @@ Verified against PubMed and Crossref; DOIs link to the records.
    [10.1128/JB.184.20.5733-5745.2002](https://doi.org/10.1128/JB.184.20.5733-5745.2002)
 7. Mathews DH, Disney MD, Childs JL, Schroeder SJ, Zuker M, Turner DH.
    Incorporating chemical modification constraints into a dynamic programming
-   algorithm for prediction of RNA secondary structure. *PNAS*
-   2004;101(19):7287–92.
+   algorithm for prediction of RNA secondary structure. *PNAS* 2004;101(19):7287–92.
    [10.1073/pnas.0401799101](https://doi.org/10.1073/pnas.0401799101)
-8. Nakagawa S, Niimura Y, Miura K, Gojobori T. Dynamic evolution of translation
+8. Lorenz R, Bernhart SH, Höner zu Siederdissen C, Tafer H, Flamm C, Stadler PF,
+   Hofacker IL. ViennaRNA Package 2.0. *Algorithms Mol Biol* 2011;6:26.
+   [10.1186/1748-7188-6-26](https://doi.org/10.1186/1748-7188-6-26)
+9. Nakagawa S, Niimura Y, Miura K, Gojobori T. Dynamic evolution of translation
    initiation mechanisms in prokaryotes. *PNAS* 2010;107(14):6382–7.
    [10.1073/pnas.1002036107](https://doi.org/10.1073/pnas.1002036107)
-9. Hockenberry AJ, Jewett MC, Amaral LAN, Wilke CO. Within-gene Shine–Dalgarno
-   sequences are not selected for function. *Mol Biol Evol* 2018;35(10):2487–98.
-   [10.1093/molbev/msy150](https://doi.org/10.1093/molbev/msy150)
-10. Osterman IA, Evfratov SA, Sergiev PV, Dontsova OA. Comparison of mRNA
+10. Accetto T, Avguštin G. Inability of *Prevotella bryantii* to form a
+    functional Shine–Dalgarno interaction reflects unique evolution of ribosome
+    binding sites in Bacteroidetes. *PLoS One* 2011;6(8):e22914.
+    [10.1371/journal.pone.0022914](https://doi.org/10.1371/journal.pone.0022914)
+11. Hockenberry AJ, Jewett MC, Amaral LAN, Wilke CO. Within-gene Shine–Dalgarno
+    sequences are not selected for function. *Mol Biol Evol* 2018;35(10):2487–98.
+    [10.1093/molbev/msy150](https://doi.org/10.1093/molbev/msy150)
+12. Osterman IA, Evfratov SA, Sergiev PV, Dontsova OA. Comparison of mRNA
     features affecting translation initiation and reinitiation. *Nucleic Acids
     Res* 2013;41(1):474–86.
     [10.1093/nar/gks989](https://doi.org/10.1093/nar/gks989)
 
-Sequence and annotation data are from NCBI Gene, Nucleotide and Taxonomy.
+Sequence and annotation data are from NCBI Gene, Nucleotide, Assembly and
+Taxonomy.
 
 ## Author
 
