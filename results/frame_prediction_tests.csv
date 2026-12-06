@@ -1,0 +1,4 @@
+prediction,bacteroidota,bacillota,holds,intervals_disjoint
+P2 Bacteroidota pairs more weakly than Bacillota,0.508,-4.557,True,True
+P4 Bacteroidota sites are more accessible (lower opening cost),3.26,3.5,True,
+P3 Cyanobacteriota sits below the median phylum,-0.429,-1.818,True,

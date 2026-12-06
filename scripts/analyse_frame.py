@@ -128,6 +128,23 @@ def main() -> int:
             bacillota=round(float(median_phylum), 3),
             holds=bool(cy.iloc[0]["mean"] > median_phylum),
             intervals_disjoint=None))
+    # the obvious confounder: are the weak phyla simply GC-rich?  Across phyla
+    # GC and score do move together, so the contrast that the prediction names
+    # is checked again inside GC strata, where composition is held roughly fixed
+    gc_by_phylum = scored.groupby("phylum")["window_gc"].mean().rename("gc")
+    merged = by_phylum.merge(gc_by_phylum, on="phylum")
+    correlation = float(np.corrcoef(merged["gc"], merged["mean"])[0, 1])
+    pair_rows = scored[scored["phylum"].isin(["Bacteroidota", "Bacillota"])].copy()
+    pair_rows["gc_bin"] = pd.cut(pair_rows["window_gc"], [0, .3, .4, .5, .6, 1.0])
+    strat = (pair_rows.groupby(["phylum", "gc_bin"], observed=True)["dg_total"]
+             .agg(n="size", median="median").reset_index())
+    strat["gc_bin"] = strat["gc_bin"].astype(str)
+    strat.to_csv(RESULTS / "frame_gc_stratified.csv", index=False)
+    print(f"\nGC check: across phyla, GC and score correlate r = {correlation:+.3f} "
+          f"(positive means GC-rich phyla score weaker)")
+    print("the predicted contrast, inside GC strata:")
+    print(strat.round(2).to_string(index=False))
+
     if verdicts:
         table = pd.DataFrame(verdicts)
         table.to_csv(RESULTS / "frame_prediction_tests.csv", index=False)
