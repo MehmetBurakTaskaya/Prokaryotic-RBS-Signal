@@ -18,7 +18,9 @@ that 2023 analysis.
 > rRNA, helices cluster 5–13 nt before the start codon — **47 %** of windows in
 > the first dataset against **32 %** under a composition-matched null, and
 > **56 %** against **31 %** in the second. The second dataset then does
-> something the first could not: it **predicts**. Predictions written from the
+> something the first could not: it **predicts** — and the score turns out to
+> track function: in **52 of 54** genomes, ribosomal protein genes pair more
+> strongly than the rest of their own genome. Predictions written from the
 > literature and committed before the data existed all held —
 > Bacteroidota pairs far more weakly than Bacillota (**+0.5** vs
 > **−4.6 kcal/mol**, intervals disjoint), and the gap survives inside every GC
@@ -75,7 +77,7 @@ the rule is written down.
 | Confidence | none | bootstrap over genera; nested variance components |
 | Sampling frame | unrecorded | a stated rule, and a second dataset built from it |
 | Predictions | none | written and committed before the data existed |
-| Reproducibility | one script, hard-coded paths, a placeholder downloader | `bash scripts/run_all.sh`, cached fetch, fixed seed, byte-identical reruns, 69 tests |
+| Reproducibility | one script, hard-coded paths, a placeholder downloader | `bash scripts/run_all.sh`, cached fetch, fixed seed, byte-identical reruns, 84 tests |
 
 The sequences themselves held up: refetched from current NCBI coordinates,
 **343 of 345** windows are identical to the 2023 strings base for base. The two
@@ -210,12 +212,63 @@ Bacteroidota is *AT-richer* than Bacillota (GC 0.29 vs 0.39) and still scores
 Bacillota against about 0.0 for Bacteroidota at every level of composition. A
 compositional explanation would have had to work in reverse.
 
+## Three more checks
+
+### Every genome scored against its own ribosome
+
+Until this point every window was scored against *Escherichia coli*'s 16S 3′
+tail. That is an assumption, and it is the one the phylum result rests on: if
+the anti-Shine–Dalgarno element differs between phyla, then "Bacteroidota pairs
+weakly" could mean no more than "Bacteroidota was scored with another clade's
+ribosome". The analysis assumed it rather than checking, so it is checked here.
+
+Each replicon's own 16S gene was pulled from its annotation and its 3′ tail
+used instead. Across all **231** genomes there are only **9** distinct tails,
+and the anti-Shine–Dalgarno core `CCUCC` is present in every one. The commonest
+(195 of 231) is `UUUCCUCCACUAG`, read 3′→5′; *E. coli*'s differs by one base at
+the very end.
+
+Rescoring changes little: the two sets of energies correlate at **0.86**, the
+in-band fraction moves from 55.6 % to 50.4 %, and the gap the prediction names
+— Bacteroidota minus Bacillota — goes from **+6.61** to **+6.18 kcal/mol**. The
+ordering of phyla is unchanged. The assumption was sound, and now it is
+evidence rather than an assumption.
+
+![Three checks on the result](docs/media/three-checks.png)
+
+### Ribosomal protein genes, against the rest of their own genome
+
+Everything so far is sequence statistics. This is the one test here that
+touches function. Ribosomal protein genes are the canonical highly expressed
+genes of a bacterium, and Ma et al. (2002) found Shine–Dalgarno strength
+tracking predicted expression. Comparing them with other genes **in the same
+genome** holds phylum, GC content and annotation quality fixed by construction.
+
+In **52 of 54** genomes with enough ribosomal protein genes in their slices,
+those genes pair more strongly than the rest of that genome — a median
+difference of **−1.98 kcal/mol** (Wilcoxon signed-rank p = 1.2 × 10⁻⁹).
+
+That is the result that makes the score more than a description: it tracks
+something a ribosome does.
+
+### Start codon type
+
+Ma et al. also report that genes beginning ATG carry a Shine–Dalgarno more
+often than GTG or TTG genes. Within a genome, ATG genes score **0.38 kcal/mol**
+stronger than GTG and TTG genes together, in 94 of 144 genomes
+(p = 1.9 × 10⁻⁶).
+
+The simple story does not quite hold, though, and the figure says so: taken
+separately the means are ATG −1.49, GTG −0.67 and **TTG −1.69**. TTG genes pair
+*better* than ATG genes. What replicates is ATG over GTG, not ATG over
+everything.
+
 ## Running it
 
 ```bash
 pip install -e ".[dev]"
 bash scripts/run_all.sh          # fetch (cached), build, audit, analyse, draw
-pytest                           # 69 tests
+pytest                           # 84 tests
 ```
 
 The fetch steps cache under `data/interim/` and never refetch, so only the first

@@ -21,7 +21,9 @@ tablolarda geçen *v1*, o 2023 çözümlemesini anlatıyor.
 > bulunuyor.** Literatürden çıkarılıp veri var olmadan önce commit'lenen
 > öndeyilerin hepsi tuttu — Bacteroidota, Bacillota'dan çok daha zayıf eşleşiyor
 > (**+0,5**'e karşı **−4,6 kcal/mol**, güven aralıkları ayrık) ve fark her GC
-> diliminde ayakta kalıyor; üstelik karıştırıcı ters yöne işaret ediyor.
+> diliminde ayakta kalıyor; üstelik karıştırıcı ters yöne işaret ediyor. Puan
+> işlevle de gidiyor: **54 genomun 52'sinde** ribozomal protein genleri kendi
+> genomlarının geri kalanından daha güçlü eşleşiyor.
 
 ![45 filumda Shine–Dalgarno gücü ve GC kontrolü](docs/media/phylum-prediction.png)
 
@@ -206,12 +208,61 @@ ve yine de 5 kcal/mol daha zayıf; üstelik fark her GC diliminde ayakta — her
 kompozisyon düzeyinde Bacillota ≈ −5,0, Bacteroidota ≈ 0,0. Kompozisyona dayalı
 bir açıklamanın ters yönde çalışması gerekirdi.
 
+## Üç kontrol daha
+
+### Her genom kendi ribozomuyla puanlandı
+
+Buraya kadar her pencere *Escherichia coli*'nin 16S 3′ ucuyla puanlandı. Bu bir
+varsayım ve filum sonucunun dayandığı varsayım tam da bu: anti-Shine–Dalgarno
+öğesi filumdan filuma değişiyorsa, "Bacteroidota zayıf eşleşiyor" demek
+"Bacteroidota başka bir kladın ribozomuyla puanlandı" demekten fazlası olmaz.
+Çözümleme bunu kontrol etmek yerine varsaymıştı; burada kontrol ediliyor.
+
+Her replikonun kendi 16S geni anotasyonundan çıkarıldı ve 3′ ucu kullanıldı.
+**231** genomun tamamında yalnızca **9** farklı kuyruk var ve anti-Shine–Dalgarno
+çekirdeği `CCUCC` hepsinde mevcut. En yaygını (231'de 195) 3′→5′ okunan
+`UUUCCUCCACUAG`; *E. coli*'ninki en uçtaki tek bir bazda farklı.
+
+Yeniden puanlama çok az şey değiştiriyor: iki enerji kümesi **0,86**
+korelasyonlu, bant oranı %55,6'dan %50,4'e iniyor ve öndeyinin adını koyduğu
+fark — Bacteroidota eksi Bacillota — **+6,61**'den **+6,18 kcal/mol**'e geçiyor.
+Filumların sıralaması değişmiyor. Varsayım doğruymuş; artık varsayım değil,
+kanıt.
+
+![Sonuç üzerine üç kontrol](docs/media/three-checks.png)
+
+### Ribozomal protein genleri, kendi genomlarının geri kalanına karşı
+
+Şimdiye kadarki her şey dizi istatistiğiydi. Buradaki tek işlevsel test bu.
+Ribozomal protein genleri bir bakterinin kanonik yüksek ifadeli genleridir ve Ma
+ve ark. (2002) Shine–Dalgarno gücünün öngörülen ifadeyle gittiğini bulmuştu.
+Bunları **aynı genomdaki** diğer genlerle karşılaştırmak, filumu, GC içeriğini ve
+anotasyon kalitesini kuruluşu gereği sabitliyor.
+
+Dilimlerinde yeterli ribozomal protein geni bulunan **54 genomun 52'sinde** bu
+genler o genomun geri kalanından daha güçlü eşleşiyor — medyan fark
+**−1,98 kcal/mol** (Wilcoxon işaretli sıra p = 1,2 × 10⁻⁹).
+
+Puanı bir betimlemeden fazlası yapan sonuç bu: ribozomun yaptığı bir şeyle
+gidiyor.
+
+### Başlangıç kodonu tipi
+
+Ma ve ark. ayrıca ATG ile başlayan genlerin GTG ya da TTG genlerinden daha sık
+Shine–Dalgarno taşıdığını bildiriyor. Genom içinde ATG genleri, GTG ve TTG
+genlerinin toplamından **0,38 kcal/mol** daha güçlü puanlanıyor; 144 genomun
+94'ünde bu yönde (p = 1,9 × 10⁻⁶).
+
+Ama basit anlatı tam tutmuyor ve figür bunu söylüyor: ayrı ayrı ortalamalar ATG
+−1,49, GTG −0,67 ve **TTG −1,69**. TTG genleri ATG'den *daha iyi* eşleşiyor.
+Yinelenen şey ATG'nin GTG'ye üstünlüğü, ATG'nin her şeye üstünlüğü değil.
+
 ## Çalıştırmak
 
 ```bash
 pip install -e ".[dev]"
 bash scripts/run_all.sh          # çek (önbellekli), kur, denetle, çözümle, çiz
-pytest                           # 69 test
+pytest                           # 84 test
 ```
 
 Çekim adımları `data/interim/` altında önbelleğe yazıyor ve bir daha çekmiyor;
